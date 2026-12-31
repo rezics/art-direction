@@ -20,6 +20,11 @@ Each transfer uses a copy of a different author's Skill, its brush and its techn
 | [Constellations of type](wind/constellations.js) | Type along a track, oriented glyphs, seeded stars and punctuation | Letterforms describe the canopy. The locations of the collar, shaft and fingers come from the new drawing. |
 | [Swiss grid](wind/swiss.js) | Twelve columns, baseline grid, fitted copy and strong diagonals | Placing the shaft on the grid left the grip clear. A separate brace model keeps the canopy connected. |
 | [Technical drawing](wind/blueprint.js) | Construction lines, line weights and a linked section view | The cutaway explains a fictional sliding collar. Projected dimensions are illustrative. |
+| [Railway lithograph](wind/lithograph.js) | Stone grain, masks, ink offsets, washes and perspective | The profile and the umbrella mechanism move against the fixed seafront. The ribs reverse in sequence. |
+| [Ink landscape](wind/ink.js) | Seeded pressure, washes, blooms and stock | The new hands, hinged canopy and sliding runner carry the action. The landscape is cached to keep wet edges still. |
+| [Graphite](wind/graphite.js) | Pencil pressure, tooth, tone and lifted marks | Separate shoulder, elbow and finger poses bring the grip through the turn. A single red accent distinguishes the cloth. |
+| [Colour woodblock](wind/woodblock.js) | Plate masks, knife paths, paper grain and graded washes | Fixed rain marks would look stuck to the print. The cut rain travels across the sheet with a periodic gust. |
+| [Linocut](wind/linocut.js) | Two relief plates, hatching, carved gaps and rolling ink | The Last Ferry needs its own black face and hand shapes to read over the moving vermilion block. |
 
 ## Reproduce a result
 

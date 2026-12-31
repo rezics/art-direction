@@ -1,5 +1,9 @@
 # Releases
 
+## 0.4.0 · Draw on paper and print from a block
+
+Five new directions explore the printed poster, ink landscape, graphite drawing, colour woodblock and linocut. Try adjusting the wet edge of a wash, the angle of a pencil, the grain of a stone or the relationship between a carved gap and an inked ridge. Each lab shows three directed actions with their counterexamples.
+
 ## 0.3.0 · Put type and line to work
 
 Editorial typography, constellations of type, the Swiss grid and technical drawing bring the collection to eight directions. The new tools fit a line by measured ink, lay glyphs along a path, snap copy to a modular grid and construct moving section views. Twelve paired tests and four independent umbrella studies are included.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Graphite"
+  short_description: "Draw and animate pencil marks, hatching and light"
+  default_prompt: "Use $rezics-graphite to animate an original pencil study from construction lines to erased highlights."

@@ -1,6 +1,6 @@
 // Generated from the study sources by tools/gallery.mjs
 globalThis.ArtLibrary = {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "index": [
     {
       "id": "pixel",
@@ -143,6 +143,53 @@ globalThis.ArtLibrary = {
             157
           ],
           "note": "The words on each sail swell with the wind. Watch the keel answer the wave before the bow turns upward."
+        }
+      ]
+    },
+    {
+      "id": "lithograph",
+      "folder": "rezics-lithograph",
+      "number": "04",
+      "name": "Railway lithograph",
+      "blurb": "Bold silhouettes and hand-cut capitals send the eye racing into the distance.",
+      "clips": [
+        {
+          "id": "summit",
+          "title": "The Summit Express",
+          "frames": 144,
+          "hero": 36,
+          "events": [
+            18,
+            54,
+            90,
+            126
+          ],
+          "note": "Follow the front crank as the engine climbs. Each axle meets the same sloping rail and turns with its neighbors."
+        },
+        {
+          "id": "riviera",
+          "title": "A Red Sail",
+          "frames": 144,
+          "hero": 44,
+          "events": [
+            12,
+            60,
+            108
+          ],
+          "note": "Follow the broken red reflection from the foot of the sail into deeper water. Rock the mast gently and let the pennant and spray travel farther."
+        },
+        {
+          "id": "moonlift",
+          "title": "The Luna Night Line",
+          "frames": 168,
+          "hero": 31,
+          "events": [
+            8,
+            73,
+            105,
+            148
+          ],
+          "note": "Trace the upper cable to the trolley. The cabin swings from its hinge while the returning car crosses the moonlit ridge."
         }
       ]
     },
@@ -294,6 +341,150 @@ globalThis.ArtLibrary = {
       ]
     },
     {
+      "id": "ink",
+      "folder": "rezics-ink-landscape",
+      "number": "10",
+      "name": "Ink landscape",
+      "blurb": "Wet ridges dissolve into mist as split bristles catch the nearest edge.",
+      "clips": [
+        {
+          "id": "morning-ferry",
+          "title": "Morning ferry",
+          "frames": 168,
+          "hero": 74,
+          "events": [
+            14,
+            69,
+            126
+          ],
+          "note": "A pole catches the river and the skiff leaves its bank of mist. Follow the three intervals of pale wash between the near pines and the sun."
+        },
+        {
+          "id": "winter-plum",
+          "title": "Winter plum",
+          "frames": 144,
+          "hero": 36,
+          "events": [
+            36,
+            72,
+            108
+          ],
+          "note": "The magpie bows into a single open flower. Loaded petals give way to scattered buds along the bare twigs."
+        },
+        {
+          "id": "lotus-current",
+          "title": "Lotus current",
+          "frames": 168,
+          "hero": 23,
+          "events": [
+            23,
+            65,
+            107,
+            149
+          ],
+          "note": "Two carp turn through the blank water. A bend runs from each painted flank to the last broken hairs of the fin."
+        }
+      ]
+    },
+    {
+      "id": "graphite",
+      "folder": "rezics-graphite",
+      "number": "11",
+      "name": "Graphite",
+      "blurb": "Pencil pressure builds a dark mass, then the eraser pulls light back through it.",
+      "clips": [
+        {
+          "id": "owl-study",
+          "title": "The barn owl",
+          "frames": 192,
+          "hero": 155,
+          "events": [
+            22,
+            50,
+            83,
+            132,
+            151,
+            162
+          ],
+          "note": "Construction circles locate the eyes. Follow the strokes as they turn around the facial disc and a kneaded eraser opens the last flecks of light."
+        },
+        {
+          "id": "paper-flight",
+          "title": "Paper flight",
+          "frames": 144,
+          "hero": 10,
+          "events": [
+            24,
+            48,
+            72,
+            96,
+            120
+          ],
+          "note": "The folded crane rises from its pencil shadow. Each field of hatching turns with one plane of the wing."
+        },
+        {
+          "id": "first-pour",
+          "title": "First pour",
+          "frames": 168,
+          "hero": 84,
+          "events": [
+            32,
+            59,
+            109,
+            124,
+            160
+          ],
+          "note": "A rubbed shadow stays on the table while the pot tips. Thin erased reflections travel across the cast metal until the last drop lands."
+        }
+      ]
+    },
+    {
+      "id": "woodblock",
+      "folder": "rezics-woodblock",
+      "number": "12",
+      "name": "Colour woodblock",
+      "blurb": "Graded colour blocks meet a fine carved contour on fibrous paper.",
+      "clips": [
+        {
+          "id": "outer-passage",
+          "title": "Outer passage",
+          "frames": 168,
+          "hero": 63,
+          "events": [
+            36,
+            63,
+            116,
+            151
+          ],
+          "note": "Watch the hull pitch as the swell passes under the sail. Long cuts describe the slopes and short splashes break at the bow."
+        },
+        {
+          "id": "plum-visitor",
+          "title": "Plum visitor",
+          "frames": 144,
+          "hero": 31,
+          "events": [
+            31,
+            66,
+            108
+          ],
+          "note": "A white-eye reaches into a flower. Follow the ink around the nearest petals as the whole branch sways."
+        },
+        {
+          "id": "late-crossing",
+          "title": "Late crossing",
+          "frames": 192,
+          "hero": 114,
+          "events": [
+            52,
+            114,
+            145
+          ],
+          "note": "A ferry crosses the path of moonlight. Compare the solid lantern blocks with the broken strokes on the canal."
+        }
+      ]
+    },
+    {
       "id": "riso",
       "folder": "rezics-risograph",
       "number": "13",
@@ -335,6 +526,54 @@ globalThis.ArtLibrary = {
             110
           ],
           "note": "The sleeve tips and the cat winks as the needle drops. Compare the two plates at the spindle while the label turns."
+        }
+      ]
+    },
+    {
+      "id": "linocut",
+      "folder": "rezics-linocut",
+      "number": "14",
+      "name": "Linocut",
+      "blurb": "Bold ink silhouettes turn on wedges of paper left by the gouge.",
+      "clips": [
+        {
+          "id": "first-lift",
+          "title": "First lift",
+          "frames": 192,
+          "hero": 42,
+          "events": [
+            28,
+            42,
+            66,
+            162
+          ],
+          "note": "A crow pushes off a bare branch. Thin white cuts open between the flight feathers as both wings rise."
+        },
+        {
+          "id": "moon-run",
+          "title": "Moon run",
+          "frames": 144,
+          "hero": 6,
+          "events": [
+            6,
+            12,
+            19,
+            78
+          ],
+          "note": "Watch a pale hare stretch and gather against the dark field. Short ink marks turn around its haunches."
+        },
+        {
+          "id": "red-sails",
+          "title": "Red sails",
+          "frames": 168,
+          "hero": 15,
+          "events": [
+            15,
+            41,
+            83,
+            127
+          ],
+          "note": "Four red sails turn above a field of poppies. Follow one rib from tip to hub through a quarter turn."
         }
       ]
     },
@@ -568,6 +807,113 @@ globalThis.ArtLibrary = {
       "cost": "medium",
       "trial": "Cut away one plane and route a leader from the exposed part to its label.",
       "watch": "Keep annotation clear of moving parts. Verify dimensions before implying accuracy."
+    },
+    {
+      "id": "lithograph",
+      "slug": "lithograph",
+      "content": [
+        "landscape",
+        "type"
+      ],
+      "mood": [
+        "warm",
+        "retro",
+        "dramatic"
+      ],
+      "motion": [
+        "still",
+        "loop"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Lead the eye from a dark foreground wedge to a sunlit destination.",
+      "watch": "View at postcard size. Reduce the number of colour shapes if the route disappears."
+    },
+    {
+      "id": "ink",
+      "slug": "ink-landscape",
+      "content": [
+        "landscape"
+      ],
+      "mood": [
+        "quiet",
+        "poetic",
+        "calm"
+      ],
+      "motion": [
+        "still",
+        "loop",
+        "reveal"
+      ],
+      "copy": "none",
+      "cost": "medium",
+      "trial": "Reserve a band of bare paper between two depths of wash.",
+      "watch": "Watch the far ridge at final contrast. Too many passes close the breathing space."
+    },
+    {
+      "id": "graphite",
+      "slug": "graphite",
+      "content": [
+        "character",
+        "object",
+        "landscape"
+      ],
+      "mood": [
+        "quiet",
+        "tender",
+        "intimate"
+      ],
+      "motion": [
+        "still",
+        "reveal"
+      ],
+      "copy": "none",
+      "cost": "medium",
+      "trial": "Build the focal turn with directed hatching and leave a single erased highlight.",
+      "watch": "Keep strokes registered to the form. Redrawing a dense field can flicker."
+    },
+    {
+      "id": "woodblock",
+      "slug": "woodblock",
+      "content": [
+        "landscape",
+        "character"
+      ],
+      "mood": [
+        "quiet",
+        "bold",
+        "poetic"
+      ],
+      "motion": [
+        "still",
+        "loop"
+      ],
+      "copy": "short",
+      "cost": "high",
+      "trial": "Lock the key line first and use a graded colour block to separate distance.",
+      "watch": "Inspect seams in the lightest areas. Each extra block needs its own registration."
+    },
+    {
+      "id": "linocut",
+      "slug": "linocut",
+      "content": [
+        "object",
+        "character",
+        "landscape"
+      ],
+      "mood": [
+        "bold",
+        "dramatic",
+        "tactile"
+      ],
+      "motion": [
+        "still",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Carve the highlight out of one dark mass and follow its turn with cuts.",
+      "watch": "Close the smallest cuts in a thumbnail test. The shape must still read."
     }
   ]
 };

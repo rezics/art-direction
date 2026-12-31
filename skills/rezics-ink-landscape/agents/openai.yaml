@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Ink Landscape"
+  short_description: "Paint pressure strokes, wet edges and reserved mist"
+  default_prompt: "Use $rezics-ink-landscape to paint and animate an original ink wash scene with a moving subject in reserved paper light."

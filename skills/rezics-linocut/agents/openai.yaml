@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Linocut"
+  short_description: "Carve bold relief prints and animate the marks"
+  default_prompt: "Use $rezics-linocut to carve a moving subject from a solid ink shape using rhythmic paper cuts."

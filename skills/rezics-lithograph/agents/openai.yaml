@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Railway Lithograph"
+  short_description: "Design and animate spot-color travel posters"
+  default_prompt: "Use $rezics-lithograph to design a moving travel poster with a strong silhouette and hand-drawn title."

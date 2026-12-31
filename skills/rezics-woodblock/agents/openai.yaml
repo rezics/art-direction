@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Colour Woodblock"
+  short_description: "Cut key lines and register graded colour blocks"
+  default_prompt: "Use $rezics-woodblock to illustrate a moving subject with registered colour blocks and a carved key line."
