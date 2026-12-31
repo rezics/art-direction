@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS · Technical drawing"
+  short_description: "Draw measured blueprints and working mechanical sections"
+  default_prompt: "Use $rezics-technical-drawing to animate an exploded view of a hand drill and show how its chuck seats."

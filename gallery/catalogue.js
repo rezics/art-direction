@@ -1,6 +1,6 @@
 // Generated from the study sources by tools/gallery.mjs
 globalThis.ArtLibrary = {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "index": [
     {
       "id": "pixel",
@@ -48,6 +48,197 @@ globalThis.ArtLibrary = {
             126
           ],
           "note": "The warm counter and cool alley each leave a trail of light. Look for the brief flicker in the last neon letter."
+        }
+      ]
+    },
+    {
+      "id": "editorial",
+      "folder": "rezics-editorial",
+      "number": "02",
+      "name": "Editorial typography",
+      "blurb": "Let a line break, a picture and a pause shape the way a title reads.",
+      "clips": [
+        {
+          "id": "in-full-bloom",
+          "title": "In full bloom",
+          "frames": 144,
+          "hero": 69,
+          "events": [
+            20,
+            51,
+            103,
+            130
+          ],
+          "note": "The roman line leads, then the italic opens with the poppy. Watch the slanted ascenders settle clear of the line above."
+        },
+        {
+          "id": "low-tide",
+          "title": "Low tide",
+          "frames": 144,
+          "hero": 63,
+          "events": [
+            12,
+            48,
+            101,
+            132
+          ],
+          "note": "The sun takes the place of a dot. Below the waterline, broken rows of ink let the eye return to the title."
+        },
+        {
+          "id": "encore",
+          "title": "Encore!",
+          "frames": 144,
+          "hero": 76,
+          "events": [
+            18,
+            40,
+            102,
+            130
+          ],
+          "note": "Follow the curtain ties as the title swings up to take a bow. A pale sunburst gives the slanted type room to read."
+        }
+      ]
+    },
+    {
+      "id": "constellations",
+      "folder": "rezics-constellations",
+      "number": "03",
+      "name": "Constellations of type",
+      "blurb": "Gold letters follow living contours and drift into new shapes.",
+      "clips": [
+        {
+          "id": "deep-orbit",
+          "title": "Deep orbit",
+          "frames": 192,
+          "hero": 18,
+          "events": [
+            36,
+            85,
+            129,
+            176
+          ],
+          "note": "Read the whale from jaw to tail. The same field of letters rises into the bands of a ringed planet."
+        },
+        {
+          "id": "moon-moth",
+          "title": "Follow the moon",
+          "frames": 144,
+          "hero": 37,
+          "events": [
+            36,
+            72,
+            108
+          ],
+          "note": "Two lines of type ride the folding wings. The four eyespots stay clear as the outer scales catch the moonlight."
+        },
+        {
+          "id": "crossing",
+          "title": "The night crossing",
+          "frames": 168,
+          "hero": 43,
+          "events": [
+            29,
+            72,
+            115,
+            157
+          ],
+          "note": "The words on each sail swell with the wind. Watch the keel answer the wave before the bow turns upward."
+        }
+      ]
+    },
+    {
+      "id": "swiss",
+      "folder": "rezics-swiss-grid",
+      "number": "05",
+      "name": "Swiss grid",
+      "blurb": "Hold the facts on a grid while a single graphic sets the pace.",
+      "clips": [
+        {
+          "id": "takt",
+          "title": "Takt",
+          "frames": 144,
+          "hero": 61,
+          "events": [
+            18,
+            37,
+            72,
+            114
+          ],
+          "note": "The grooves turn at a steady pace. Read down the shared left edge from title to programme to city while the record spins."
+        },
+        {
+          "id": "velo",
+          "title": "Vélo",
+          "frames": 120,
+          "hero": 56,
+          "events": [
+            16,
+            27,
+            65,
+            103
+          ],
+          "note": "A track cyclist pedals against a moving field of stripes. The title accelerates into place, then holds clear of the race."
+        },
+        {
+          "id": "nachtkino",
+          "title": "Nachtkino",
+          "frames": 144,
+          "hero": 66,
+          "events": [
+            14,
+            42,
+            87,
+            125
+          ],
+          "note": "Three film frames catch successive instants of a blink. Opposite them, a long German compound resolves into two short lines."
+        }
+      ]
+    },
+    {
+      "id": "blueprint",
+      "folder": "rezics-technical-drawing",
+      "number": "06",
+      "name": "Technical drawing",
+      "blurb": "Measured lines reveal how hidden parts fit and move.",
+      "clips": [
+        {
+          "id": "iris",
+          "title": "Through the iris",
+          "frames": 144,
+          "hero": 25,
+          "events": [
+            0,
+            36,
+            72,
+            108
+          ],
+          "note": "The lens stops down and opens again. Follow the moving edges from the front elevation to the gold stops in section."
+        },
+        {
+          "id": "pen",
+          "title": "The hidden reservoir",
+          "frames": 168,
+          "hero": 85,
+          "events": [
+            8,
+            77,
+            100,
+            161
+          ],
+          "note": "The barrel slides off the ink cartridge. The enlarged plan shows how the slit meets the breather hole."
+        },
+        {
+          "id": "piston",
+          "title": "One fixed length",
+          "frames": 144,
+          "hero": 17,
+          "events": [
+            0,
+            36,
+            72,
+            108
+          ],
+          "note": "Watch the two gold bearings. The slider slows at each end while the flywheel turns at constant speed."
         }
       ]
     },
@@ -290,6 +481,93 @@ globalThis.ArtLibrary = {
       "cost": "medium",
       "trial": "Make one spot ink carry the focal shape and reserve the overlap for its deepest value.",
       "watch": "Compare the plates alone. A shifted screen can fill small counters or crawl in motion."
+    },
+    {
+      "id": "editorial",
+      "slug": "editorial",
+      "content": [
+        "type",
+        "diagram"
+      ],
+      "mood": [
+        "quiet",
+        "formal",
+        "warm",
+        "precise"
+      ],
+      "motion": [
+        "still",
+        "reveal"
+      ],
+      "copy": "long",
+      "cost": "low",
+      "trial": "Set a real paragraph and its caption at final width before fitting the image.",
+      "watch": "Check the longest line after reflow. Protect the reading order when space runs out."
+    },
+    {
+      "id": "constellations",
+      "slug": "constellations",
+      "content": [
+        "type",
+        "diagram"
+      ],
+      "mood": [
+        "curious",
+        "poetic",
+        "playful"
+      ],
+      "motion": [
+        "still",
+        "loop",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Give the first word an unmistakable entry point and orbit the others around it.",
+      "watch": "Trace the phrase without motion. Spacing can reverse the intended reading order."
+    },
+    {
+      "id": "swiss",
+      "slug": "swiss-grid",
+      "content": [
+        "type",
+        "diagram",
+        "interface"
+      ],
+      "mood": [
+        "precise",
+        "formal",
+        "bold"
+      ],
+      "motion": [
+        "still",
+        "reveal"
+      ],
+      "copy": "long",
+      "cost": "low",
+      "trial": "Align the focal image and two levels of copy to a shared modular grid.",
+      "watch": "Try the narrowest crop. Long labels can push a critical alignment off the grid."
+    },
+    {
+      "id": "blueprint",
+      "slug": "technical-drawing",
+      "content": [
+        "diagram",
+        "object"
+      ],
+      "mood": [
+        "precise",
+        "curious",
+        "formal"
+      ],
+      "motion": [
+        "still",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Cut away one plane and route a leader from the exposed part to its label.",
+      "watch": "Keep annotation clear of moving parts. Verify dimensions before implying accuracy."
     }
   ]
 };

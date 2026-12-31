@@ -1,5 +1,9 @@
 # Releases
 
+## 0.3.0 · Put type and line to work
+
+Editorial typography, constellations of type, the Swiss grid and technical drawing bring the collection to eight directions. The new tools fit a line by measured ink, lay glyphs along a path, snap copy to a modular grid and construct moving section views. Twelve paired tests and four independent umbrella studies are included.
+
 ## 0.2.0 · Direct a trial
 
 Choose a medium in the [visual planner](https://rezics.github.io/art-direction/gallery/director.html) and compare the first two candidates against one action. The Art Director Skill uses the same rules offline, verifies the presence of each requested pack and records decisions from the artist's actual trial sheets. A local installer accepts named packs or the whole edition and preserves existing installations.

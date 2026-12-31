@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS · Constellations of type"
+  short_description: "Shape type into illustrations and animated letter fields"
+  default_prompt: "Use $rezics-constellations to make a short looping calligram of a swan unfolding its wings."

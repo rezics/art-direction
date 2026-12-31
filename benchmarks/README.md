@@ -16,6 +16,10 @@ Each transfer uses a copy of a different author's Skill, its brush and its techn
 | [Cut paper](wind/paper.js) | Die cuts, holes, joint projection, stacking and tearing | A five-panel mechanism and a separate far edge carry the canopy through the reversal. |
 | [Cel animation](wind/cel.js) | Held poses, stroke pressure, smears, impacts and spray | New character keys, a sliding collar and two connected paws. The animator owns the grip. |
 | [Risograph](wind/riso.js) | Spot screens, knockouts, independent plates and registration | The dog, rib geometry, cloth lag and recovery are separate drawings. The preview simulates inks on an RGB display. |
+| [Editorial typography](wind/editorial.js) | Folio spans, measured type, rules and masked reveals | Two headlines change the meaning at the reversal. Layout still needs review when fallback fonts change. |
+| [Constellations of type](wind/constellations.js) | Type along a track, oriented glyphs, seeded stars and punctuation | Letterforms describe the canopy. The locations of the collar, shaft and fingers come from the new drawing. |
+| [Swiss grid](wind/swiss.js) | Twelve columns, baseline grid, fitted copy and strong diagonals | Placing the shaft on the grid left the grip clear. A separate brace model keeps the canopy connected. |
+| [Technical drawing](wind/blueprint.js) | Construction lines, line weights and a linked section view | The cutaway explains a fictional sliding collar. Projected dimensions are illustrative. |
 
 ## Reproduce a result
 

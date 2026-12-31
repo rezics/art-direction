@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Swiss Grid"
+  short_description: "Set modular posters and kinetic type on a grid"
+  default_prompt: "Use $rezics-swiss-grid to design a motion poster from my event details and adapt it to portrait."

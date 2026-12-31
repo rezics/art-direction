@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Editorial Typography"
+  short_description: "Compose illustrated covers and moving titles"
+  default_prompt: "Use $rezics-editorial to set my feature headline as an illustrated opening title with a readable hold."
