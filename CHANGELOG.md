@@ -1,5 +1,9 @@
 # Releases
 
+## 0.5.0 · Tell a story with a fold or an opening
+
+Two new directions explore printed ephemera and silhouette theatre. Reposition a postmark or crease, rig a joint at its real pivot and change the distance to the screen. Six new short studies show how small shifts in layering, tension and negative space alter the action.
+
 ## 0.4.0 · Draw on paper and print from a block
 
 Five new directions explore the printed poster, ink landscape, graphite drawing, colour woodblock and linocut. Try adjusting the wet edge of a wash, the angle of a pencil, the grain of a stone or the relationship between a carved gap and an inked ridge. Each lab shows three directed actions with their counterexamples.

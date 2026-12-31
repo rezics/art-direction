@@ -1,6 +1,6 @@
 // Generated from the study sources by tools/gallery.mjs
 globalThis.ArtLibrary = {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "index": [
     {
       "id": "pixel",
@@ -578,6 +578,63 @@ globalThis.ArtLibrary = {
       ]
     },
     {
+      "id": "ephemera",
+      "folder": "rezics-ephemera",
+      "number": "15",
+      "name": "Printed ephemera",
+      "blurb": "Torn edges, overlapping ink and a few scraps of paper piece together a memory.",
+      "clips": [
+        {
+          "id": "isola",
+          "title": "Post from Isola",
+          "frames": 156,
+          "hero": 80,
+          "events": [
+            20,
+            36,
+            51,
+            58,
+            69,
+            99,
+            126
+          ],
+          "note": "A ferry stub and a tinted postcard settle on the journal. Watch the last impression bridge the postage and the folded map."
+        },
+        {
+          "id": "poppy",
+          "title": "The June Specimen",
+          "frames": 156,
+          "hero": 88,
+          "events": [
+            18,
+            42,
+            53,
+            62,
+            74,
+            81,
+            114
+          ],
+          "note": "A pressed flower settles onto a collection card. Follow the short shadow beneath the stem as the tape goes down."
+        },
+        {
+          "id": "aurora",
+          "title": "Under the Big Top",
+          "frames": 168,
+          "hero": 85,
+          "events": [
+            25,
+            38,
+            51,
+            62,
+            78,
+            92,
+            115
+          ],
+          "note": "The evening programme fills with printed souvenirs. Watch the row stub peel away along the paired half circles."
+        }
+      ]
+    },
+    {
       "id": "cel",
       "folder": "rezics-cel-animation",
       "number": "16",
@@ -624,6 +681,58 @@ globalThis.ArtLibrary = {
             107
           ],
           "note": "The bell plunges into the bay. Its underwater rebound leads the last falling beads of spray."
+        }
+      ]
+    },
+    {
+      "id": "silhouette",
+      "folder": "rezics-silhouette",
+      "number": "17",
+      "name": "Silhouette theatre",
+      "blurb": "Hinged silhouettes, pierced patterns and coloured light turn a cloth screen into a stage.",
+      "clips": [
+        {
+          "id": "borrowed-moon",
+          "title": "Borrowed moon",
+          "frames": 168,
+          "hero": 50,
+          "events": [
+            40,
+            52,
+            89,
+            126,
+            138
+          ],
+          "note": "A fox pushes the hanging moon, watches it swing and catches the rim on its return. Follow the small bend left in the elbow at release."
+        },
+        {
+          "id": "first-light",
+          "title": "First light below",
+          "frames": 168,
+          "hero": 66,
+          "events": [
+            17,
+            54,
+            66,
+            81,
+            116
+          ],
+          "note": "A diver offers one finger to a jellyfish. Light passes through the bell and visor as the filament touches the glove."
+        },
+        {
+          "id": "two-passengers",
+          "title": "Two passengers",
+          "frames": 180,
+          "hero": 84,
+          "events": [
+            37,
+            52,
+            84,
+            99,
+            122,
+            135
+          ],
+          "note": "One swallow tips the balance pole and another helps to steady it. Watch the free leg answer the tilt while the shoe on the wire stays planted."
         }
       ]
     }
@@ -914,6 +1023,49 @@ globalThis.ArtLibrary = {
       "cost": "medium",
       "trial": "Carve the highlight out of one dark mass and follow its turn with cuts.",
       "watch": "Close the smallest cuts in a thumbnail test. The shape must still read."
+    },
+    {
+      "id": "ephemera",
+      "slug": "ephemera",
+      "content": [
+        "type",
+        "object"
+      ],
+      "mood": [
+        "retro",
+        "warm",
+        "playful"
+      ],
+      "motion": [
+        "still",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Stage the key fact on the top ticket and let an overlap reveal the date beneath.",
+      "watch": "Protect required text from distress, folds and changing overlaps."
+    },
+    {
+      "id": "silhouette",
+      "slug": "silhouette",
+      "content": [
+        "character",
+        "landscape"
+      ],
+      "mood": [
+        "dramatic",
+        "poetic",
+        "quiet"
+      ],
+      "motion": [
+        "still",
+        "loop",
+        "action"
+      ],
+      "copy": "none",
+      "cost": "low",
+      "trial": "Separate the gesture from the body using a single opening to the lit background.",
+      "watch": "Check overlapping limbs at the fastest beat. Interior detail cannot rescue a closed gap."
     }
   ]
 };

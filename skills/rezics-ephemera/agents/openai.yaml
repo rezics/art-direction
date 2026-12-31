@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Printed Ephemera"
+  short_description: "Compose tactile paper collages and stop-motion clips"
+  default_prompt: "Use $rezics-ephemera to tell a short story with overlapping printed scraps, torn edges and physical motion."

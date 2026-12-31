@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Silhouette Theatre"
+  short_description: "Stage jointed shadow puppets on a backlit screen"
+  default_prompt: "Use $rezics-silhouette to design and animate an original shadow theatre scene with hinged flat puppets and pierced details."

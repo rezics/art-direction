@@ -25,6 +25,8 @@ Each transfer uses a copy of a different author's Skill, its brush and its techn
 | [Graphite](wind/graphite.js) | Pencil pressure, tooth, tone and lifted marks | Separate shoulder, elbow and finger poses bring the grip through the turn. A single red accent distinguishes the cloth. |
 | [Colour woodblock](wind/woodblock.js) | Plate masks, knife paths, paper grain and graded washes | Fixed rain marks would look stuck to the print. The cut rain travels across the sheet with a periodic gust. |
 | [Linocut](wind/linocut.js) | Two relief plates, hatching, carved gaps and rolling ink | The Last Ferry needs its own black face and hand shapes to read over the moving vermilion block. |
+| [Printed ephemera](wind/ephemera.js) | Deckled cards, type, folds, ticket stock, tape and a cancellation mark | A new character and canopy act on a moving postcard. Two-frame holds keep the paper still between changes. |
+| [Silhouette theatre](wind/silhouette.js) | Shadow projection, hinges, reach and gauze | Two arms move a sliding runner on the west embankment. Flexible panels are timed by hand and snap at the turn. |
 
 ## Reproduce a result
 
