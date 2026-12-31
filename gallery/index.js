@@ -1,0 +1,37 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+(() => {
+  'use strict';
+  const { index, version } = globalThis.ArtLibrary;
+  const byId = (id) => document.getElementById(id);
+  const link = 'https://github.com/rezics/art-direction';
+  byId('total').textContent =
+    index.length + ' directions / ' + index.reduce((sum, p) => sum + p.clips.length, 0) + ' motion studies';
+  byId('edition').textContent = 'v' + version;
+  byId('source').href = link + '/tree/v' + version;
+  byId('download').href = link + '/releases/tag/v' + version;
+  for (const p of index) {
+    const plate = document.createElement('article');
+    plate.id = p.id;
+    const a = document.createElement('a');
+    a.className = 'work';
+    a.href = 'skills/' + p.folder + '/playground.html?from=gallery';
+    const image = new Image(960, 540);
+    image.src = 'gallery/plates/' + p.id + '.webp';
+    image.alt = p.clips[0].title;
+    const art = document.createElement('div');
+    art.className = 'image';
+    art.append(image);
+    const name = document.createElement('h2');
+    const number = document.createElement('span');
+    number.textContent = p.number;
+    const arrow = document.createElement('span');
+    arrow.textContent = '↗';
+    arrow.setAttribute('aria-hidden', 'true');
+    name.append(number, document.createTextNode(p.name), arrow);
+    a.append(art, name);
+    const intro = document.createElement('p');
+    intro.textContent = p.blurb;
+    plate.append(a, intro);
+    byId('plates').append(plate);
+  }
+})();

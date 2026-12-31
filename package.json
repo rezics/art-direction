@@ -1,0 +1,29 @@
+{
+  "name": "@rezics/art-direction",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "description": "Art direction skills, executable brushes and motion studies for people and coding agents",
+  "scripts": {
+    "playgrounds": "node tools/playgrounds.mjs",
+    "test": "node tools/playgrounds.mjs --check && node tools/check.mjs",
+    "test:deep": "node tools/check.mjs --deep",
+    "render": "node tools/render.mjs",
+    "study": "node tools/studies.mjs",
+    "proof": "node tools/proof.mjs",
+    "bundle": "node tools/bundle.mjs",
+    "gallery": "node tools/gallery.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  },
+  "engines": {
+    "node": ">=22.2.0"
+  },
+  "homepage": "https://rezics.github.io/art-direction/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rezics/art-direction.git"
+  }
+}

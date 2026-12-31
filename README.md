@@ -1,27 +1,38 @@
 # REZICS Art Direction
 
-**Drawing tools, motion studies and reproducible art direction for people and coding agents.**
+**Executable brushes, motion studies and an art direction library for people and coding agents.**
 
-A kitten raises a paw. The toy tips and rolls back. Hold that action constant and four different decisions become visible. Where do the pixels break? How high is the paw above the page? Which pose gets held? Where does the blue plate end?
+[Open the gallery](https://rezics.github.io/art-direction/) · [Compare the same shot](https://rezics.github.io/art-direction/gallery/compare.html) · [Download an edition](https://github.com/rezics/art-direction/releases) · [AGPL-3.0-only](LICENSE)
 
-![The same kitten in pixel art, cut paper, cel animation and a two-ink print](gallery/compare/kitten-all.webp)
+![A kitten reaches for a toy in four media](gallery/compare/kitten-all.webp)
 
-[Project plan](docs/plan.md) · [Direction catalogue](directions.json) · [Releases](https://github.com/rezics/art-direction/releases) · [AGPL-3.0-only](LICENSE)
+A kitten raises a paw. The toy tips and rolls back. Hold that action constant and four different decisions become visible. Where do the pixels break? How high is the paw above the paper? Which pose gets held? Where does the blue plate end?
 
-## 16 · Cel animation
+## Draw something new
 
-[Download the standalone Skill](https://github.com/rezics/art-direction/releases/download/v0.1.0-cel.1/rezics-cel-animation.zip) · [Watch the three studies](https://github.com/rezics/art-direction/releases/download/v0.1.0-cel.1/cel-animation.mp4) · [Watch the independent wind study](https://github.com/rezics/art-direction/releases/download/v0.1.0-cel.1/cel-wind.mp4)
+1. Open [the gallery](https://rezics.github.io/art-direction/) or download and extract an offline edition. No server is needed. Each direction includes three original shots. Select **Show fault**, scrub the timeline, then move the comparison line.
+2. To use a Skill, extract its ZIP into your agent's skills directory. Keep the whole named folder. For example, open [Cel animation](skills/rezics-cel-animation/SKILL.md), try a prompt and inspect the first contact drawing before approving a longer sequence.
+3. To use a brush in your own project, open the folder's `assets` directory. Its browser script has no runtime dependencies. The linked technical reference in each Skill includes a worked example.
 
-![Last inning, Right of way and Harbor patrol](gallery/compare/cel-animation.webp)
+> Use $rezics-cel-animation to draw a bicycle courier slamming on the brakes. Keep the frame wide enough to see both wheels. Let the scarf settle after the stop. Show me the two poses on either side of contact.
 
-Unzip and open `rezics-cel-animation/playground.html` locally. Select a shot, choose **Show fault** and drag the wipe over the same frame. For an agent, place the entire folder inside a skills directory. Read [the Skill](skills/rezics-cel-animation/SKILL.md) or [the brush reference](skills/rezics-cel-animation/references/brush.md) to draw another subject.
+![Three cel animation shots](gallery/compare/cel-animation.webp)
 
-This first preview includes 404 frames of original studies and [144 frames of independent transfer](benchmarks/wind/cel.js). All are silent and play at 24 fps.
+## Editions
 
-## A small experiment
+<!-- directions -->
 
-Compare the [moment of contact](gallery/compare/pinball-all.webp) on the pinball table with [a train crossing the bay](gallery/compare/coast-all.webp). One shot lives on a swing and a collision. The other needs depth, a fixed horizon and enough room for the train to enter the picture. An art direction has to work in both.
+| No. | Direction | Try it |
+| --- | --- | --- |
+| 01 | [Pixel art](skills/rezics-pixel-art/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-pixel-art/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.1.0/rezics-pixel-art.zip) |
+| 07 | [Cut paper](skills/rezics-cut-paper/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cut-paper/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.1.0/rezics-cut-paper.zip) |
+| 13 | [Risograph](skills/rezics-risograph/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-risograph/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.1.0/rezics-risograph.zip) |
+| 16 | [Cel animation](skills/rezics-cel-animation/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cel-animation/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.1.0/rezics-cel-animation.zip) |
 
-Each direction will pair an installable Skill and an executable brush with three short films and editable counterexamples. The release plan includes an offline playground, a director for choosing between media, original Blender scenes and a way to bring three-dimensional movement back into drawings.
+<!-- /directions -->
 
-The work here starts with original procedural artwork. See [the project plan](docs/plan.md) for the scope and acceptance tests of each release.
+## Check that it transfers
+
+The [pinball table](gallery/compare/pinball-all.webp) lives on a swing and a collision. The [coastal crossing](gallery/compare/coast-all.webp) needs a fixed horizon and room for a train to enter. Then we withheld the original scenes and gave different makers [one six-second wind brief](benchmarks/README.md). Open [the same umbrella in different media](https://rezics.github.io/art-direction/gallery/compare.html#wind).
+
+[Render a movie or make a proof sheet](docs/production.md) · [Roadmap and craft criteria](docs/plan.md) · [Changes](CHANGELOG.md) · [Provenance](docs/production.md#provenance)

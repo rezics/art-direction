@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Pixel Art"
+  short_description: "Animate precise pixel clusters and palette cycles"
+  default_prompt: "Use $rezics-pixel-art to animate a low-resolution scene with a stable pixel grid and a restrained palette."

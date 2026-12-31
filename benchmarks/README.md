@@ -1,0 +1,24 @@
+# One gust, new hands
+
+The [shared scene stage](../studio/drawing.js) answers a narrow question. How do four different mark-making systems describe the same pose? It keeps the camera, props and actors in common. The independent exercise here removes that convenience.
+
+## Brief
+
+A gust turns a red umbrella inside out. Its owner pulls it back into shape. Keep the handle in the hand throughout. Make a silent, six-second loop at 24 frames per second.
+
+Each transfer uses a copy of a different author's Skill, its brush and its technical notes. We withheld the original studies, existing scene source, suggested staging, art assets and other submissions from the new assignment. The paper maker had previously seen the common kitten and coastal shots while working on the director. The exercise tests reuse, and does not establish a scientific blind comparison.
+
+## Notes from the transfer
+
+| Direction | Tool that carried over | Work still needed |
+| --- | --- | --- |
+| [Pixel art](wind/pixel.js) | Indexed clusters, stamps, palette cycling and native-grid presentation | A common anchor for the two hands, shaft and moving ribs. The trial's sampler and grip are now available in the brush. The reflections remain local to this shot. |
+| [Cut paper](wind/paper.js) | Die cuts, holes, joint projection, stacking and tearing | A five-panel mechanism and a separate far edge carry the canopy through the reversal. |
+| [Cel animation](wind/cel.js) | Held poses, stroke pressure, smears, impacts and spray | New character keys, a sliding collar and two connected paws. The animator owns the grip. |
+| [Risograph](wind/riso.js) | Spot screens, knockouts, independent plates and registration | The dog, rib geometry, cloth lag and recovery are separate drawings. The preview simulates inks on an RGB display. |
+
+## Reproduce a result
+
+Open [Compare](../gallery/compare.html#wind) locally or run `npm run study -- --style pixel --clip wind` after installing the [render tools](../docs/production.md). Each file defines a single `RezicsTransfer` object. Load the corresponding brush first. The scene receives only the scaled canvas context and a zero-based frame.
+
+Before releasing, run `npm run test:deep`, then check the grip and arc on both sides of the inversion and across the loop boundary. For a new test, choose an unreleased subject and record the tools and missing decisions before showing any examples. Never score a copy of these public studies as independent work.

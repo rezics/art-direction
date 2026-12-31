@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Cut Paper"
+  short_description: "Build cut paper scenes with responsive shadows"
+  default_prompt: "Use $rezics-cut-paper to design a layered paper scene with a clear hinge and shadows that follow the paper."

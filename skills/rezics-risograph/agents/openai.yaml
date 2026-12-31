@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Risograph"
+  short_description: "Separate and animate two inks on a fixed dot screen"
+  default_prompt: "Use $rezics-risograph to create a two-ink poster loop and proof its separations at delivery size."

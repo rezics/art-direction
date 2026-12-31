@@ -1,0 +1,89 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Compare / REZICS Art Direction</title>
+ <link rel="stylesheet" href="gallery.css">
+ <link rel="stylesheet" href="compare.css">
+</head>
+<body>
+<main>
+ <header>
+  <a class="word" href="../index.html">REZICS</a><span class="slash">/</span>
+  <a href="../index.html">Art Direction</a>
+  <nav aria-label="Collection">
+   <a href="../index.html#install">Install</a>
+   <a id="source" href="https://github.com/rezics/art-direction" target="_blank" rel="noopener">Source ↗</a>
+  </nav>
+ </header>
+ <div class="title">
+  <h1>Compare</h1>
+  <div id="shots" role="group" aria-label="Choose an action">
+   <button data-shot="kitten">Kitten</button>
+   <button data-shot="pinball">Pinball</button>
+   <button data-shot="coast">Coast</button>
+   <button data-shot="wind">Red umbrella</button>
+  </div>
+ </div>
+ <div class="desk">
+  <section class="player" aria-label="Synchronized studies">
+   <div id="stage" aria-busy="true"></div>
+   <p id="notice" role="status"></p>
+   <div class="transport">
+    <button id="play" aria-label="Play" title="Play or pause (Space)">▶</button>
+    <button id="prev" aria-label="Previous frame" title="Previous frame (Left arrow)">‹</button>
+    <button id="next" aria-label="Next frame" title="Next frame (Right arrow)">›</button>
+    <input id="seek" type="range" min="0" max="143" value="0" aria-label="Animation frame">
+    <output id="count" for="seek" aria-live="off"></output>
+    <select id="speed" aria-label="Playback speed">
+     <option value=".25">¼×</option><option value=".5">½×</option>
+     <option value="1" selected>1×</option><option value="2">2×</option>
+    </select>
+   </div>
+  </section>
+  <aside>
+   <section>
+    <div class="eyebrow" id="timing"></div>
+    <h2 id="shot"></h2>
+    <p id="note"></p>
+    <div id="sources"></div>
+   </section>
+   <section id="layout" hidden>
+    <h3>Compare media</h3>
+    <div class="actions" role="group" aria-label="Comparison layout">
+     <button id="four">Four directions</button>
+     <button id="pair">Choose a pair</button>
+    </div>
+    <div id="picks" hidden>
+     <label>Left <select id="left"></select></label>
+     <label>Right <select id="right"></select></label>
+    </div>
+   </section>
+   <section id="inspect">
+    <h3>Inspect the frame</h3>
+    <div class="actions">
+     <button id="values" aria-pressed="false" title="Reduce the image to three shades of grey">Three values</button>
+     <button id="small" aria-pressed="false" title="View each drawing at 180 pixels wide">180 px wide</button>
+    </div>
+    <p id="hint">Select a drawing to see it alone.</p>
+    <button id="back" hidden>← Show all four</button>
+   </section>
+  </aside>
+ </div>
+ <footer>
+  <span>Pause to link to a frame.</span>
+  <span class="keys">Space to play &nbsp; ← → to step &nbsp; Esc to return</span>
+  <a href="../LICENSE">AGPL-3.0-only</a>
+ </footer>
+</main>
+<noscript>Enable JavaScript to play the local Canvas studies.</noscript>
+<script src="catalogue.js"></script>
+<script src="../studio/drawing.js"></script>
+<script src="../studio/kitten.js"></script>
+<script src="../studio/pinball.js"></script>
+<script src="../studio/coast.js"></script>
+<script src="compare.js"></script>
+</body>
+</html>

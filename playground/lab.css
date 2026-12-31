@@ -1,0 +1,489 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+:root {
+  --ink: #192629;
+  --weak: #535e5f;
+  --paper: #f8f6ee;
+  --line: #c6c9be;
+  --signal: #b8391e;
+  --orange: #fb6436;
+  --mono: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --wipe: 48%;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    16px/1.44 system-ui,
+    sans-serif;
+}
+main {
+  width: min(1480px, 93vw);
+  margin: 0 auto;
+}
+header,
+nav,
+.title,
+.transport,
+.actions,
+.tools,
+footer {
+  display: flex;
+  align-items: center;
+}
+header,
+footer {
+  justify-content: space-between;
+  padding: 16px 0;
+  font-size: 14px;
+  gap: 15px;
+}
+header {
+  border-bottom: 1.5px solid var(--ink);
+}
+.word {
+  font-size: 18px;
+  letter-spacing: -0.065em;
+  font-weight: 950;
+}
+.slash {
+  color: var(--signal);
+}
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+header a {
+  font-weight: 580;
+  text-decoration: none;
+}
+a:hover,
+.plain:hover {
+  color: var(--signal);
+  text-decoration: underline;
+}
+nav {
+  margin-left: auto;
+  gap: 20px;
+}
+button,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  border: none;
+  background: none;
+}
+button,
+select,
+input {
+  cursor: pointer;
+  margin: 0;
+}
+button {
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 3px solid #206ca8;
+  outline-offset: 3px;
+}
+.title {
+  gap: 15px;
+  padding: 21px 0;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font:
+    550 clamp(28px, 3vw, 52px)/1 Georgia,
+    serif;
+  letter-spacing: -0.045em;
+}
+.number,
+#medium,
+.label {
+  font: 600 12px/1.2 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.number {
+  color: var(--signal);
+  font-size: 19px;
+}
+#medium {
+  margin-left: auto;
+  color: var(--weak);
+}
+.desk {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(302px, 26vw, 399px);
+  align-items: start;
+  gap: clamp(24px, 3.6vw, 64px);
+}
+#stage {
+  isolation: isolate;
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: var(--ink);
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#film,
+#mistake,
+#split {
+  position: absolute;
+  inset: 0;
+}
+#mistake {
+  clip-path: inset(0 calc(100% - var(--wipe)) 0 0);
+}
+#split {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 12px;
+}
+.label {
+  padding: 5px 7px;
+  color: white;
+  background: var(--ink);
+}
+.label:first-child {
+  background: var(--signal);
+}
+#split::before,
+#split::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: var(--wipe);
+  height: 100%;
+  width: 2px;
+  background: white;
+  box-shadow: 0 0 5px #0006;
+  transform: translateX(-50%);
+}
+#split::after {
+  content: '↔';
+  font: 700 23px/38px system-ui;
+  color: var(--ink);
+  text-align: center;
+  height: 38px;
+  top: 50%;
+  width: 38px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.wipe {
+  position: absolute;
+  inset: 0;
+  cursor: ew-resize;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+}
+#split:focus-within::after {
+  outline: 3px solid #206ca8;
+}
+.transport {
+  gap: 5px;
+  padding: 10px 0 16px;
+}
+.transport button {
+  padding: 0;
+  font-size: 27px;
+  line-height: 1;
+  min-width: 32px;
+  height: 36px;
+}
+.transport button:hover,
+button[aria-pressed='true'].active {
+  background: #d6d9ce;
+}
+.transport button.dark {
+  font-size: 15px;
+  color: var(--paper);
+  background: var(--ink);
+  width: 40px;
+  margin-right: 6px;
+}
+button.dark:hover {
+  background: var(--signal);
+}
+.track {
+  position: relative;
+  display: flex;
+  flex: auto;
+  margin: 0 10px;
+  min-width: 42px;
+}
+input[type='range']:not(.wipe) {
+  appearance: none;
+  display: block;
+  height: 28px;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+}
+input[type='range']:not(.wipe)::-webkit-slider-runnable-track {
+  height: 3px;
+  background: linear-gradient(to right, var(--ink) var(--at), var(--line) var(--at));
+}
+input[type='range']:not(.wipe)::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--signal);
+  margin-top: -5.5px;
+}
+input[type='range']:not(.wipe)::-moz-range-track {
+  height: 3px;
+  background: var(--line);
+}
+input[type='range']:not(.wipe)::-moz-range-progress {
+  height: 3px;
+  background: var(--ink);
+}
+input[type='range']:not(.wipe)::-moz-range-thumb {
+  border: none;
+  background: var(--signal);
+}
+#ticks {
+  position: absolute;
+  top: calc(50% + 5px);
+  left: 7px;
+  right: 7px;
+  pointer-events: none;
+}
+#ticks i {
+  position: absolute;
+  width: 1px;
+  height: 5px;
+  background: var(--signal);
+}
+#count,
+#speed {
+  font: 600 13px var(--mono);
+  white-space: nowrap;
+}
+#speed {
+  padding: 7px 0 7px 5px;
+}
+#clips {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+#clips button {
+  display: flex;
+  gap: 9px;
+  padding: 10px 0;
+  align-items: center;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 560;
+  border-top: 3px solid var(--line);
+}
+#clips button:hover,
+#clips button[aria-pressed='true'] {
+  color: var(--signal);
+  border-color: var(--signal);
+}
+#clips canvas {
+  width: min(39%, 122px);
+}
+aside {
+  border-top: 2px solid var(--ink);
+}
+h2 {
+  font-weight: 680;
+  letter-spacing: -0.025em;
+  font-size: 18px;
+}
+.tools {
+  padding: 13px 0 16px;
+  justify-content: space-between;
+}
+.plain {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  padding: 0;
+}
+#controls label,
+.plain {
+  font-size: 14px;
+}
+#controls label {
+  display: block;
+  padding-bottom: 7px;
+  font-weight: 500;
+}
+#controls output {
+  float: right;
+  font: 600 13px/1.5 var(--mono);
+  color: var(--signal);
+}
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin: 5px 0 21px;
+}
+.actions button {
+  min-height: 40px;
+  border: 1px solid var(--ink);
+  padding: 7px 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.actions button:hover,
+.actions button[aria-pressed='true'] {
+  color: white;
+  background: var(--signal);
+  border-color: var(--signal);
+}
+#compare {
+  grid-column: span 2;
+}
+#compare[aria-pressed='false'] {
+  color: white;
+  background: var(--ink);
+}
+#compare:hover {
+  background: var(--signal);
+  border-color: var(--signal);
+}
+#notes {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+#notes p {
+  font-size: 15px;
+  color: #3d4545;
+  margin: 6px 0;
+}
+#notes b,
+#notice {
+  color: var(--signal);
+}
+#settings {
+  width: 100%;
+  font: 13px var(--mono);
+  height: 120px;
+  background: white;
+}
+footer {
+  margin-top: 23px;
+  border-top: 1px solid var(--line);
+  color: var(--weak);
+  font-size: 13px;
+}
+@media (min-width: 1700px) {
+  .title {
+    padding: 30px 0;
+  }
+}
+@media (max-width: 1130px) {
+  #clips button {
+    display: block;
+    font-size: 13px;
+  }
+  #clips canvas {
+    width: 100%;
+    margin-bottom: 6px;
+  }
+}
+@media (max-width: 880px) {
+  .desk {
+    display: block;
+  }
+  aside {
+    margin-top: 16px;
+  }
+  #controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 21px;
+  }
+  .actions {
+    display: flex;
+  }
+  .actions button {
+    flex: 1;
+    padding: 7px;
+  }
+}
+@media (max-width: 590px) {
+  header,
+  footer {
+    font-size: 12px;
+    gap: 8px;
+    padding: 12px 0;
+  }
+  .title {
+    gap: 10px;
+    padding: 16px 0;
+  }
+  header nav {
+    gap: 12px;
+  }
+  #medium,
+  .keys {
+    display: none;
+  }
+  .word {
+    font-size: 15px;
+  }
+  .transport {
+    gap: 2px;
+    padding: 8px 0 12px;
+  }
+  .track {
+    margin: 0 6px;
+  }
+  .transport button.dark {
+    width: 35px;
+    margin-right: 1px;
+  }
+  .transport button {
+    min-width: 27px;
+  }
+  #count,
+  #speed {
+    font-size: 11px;
+  }
+  #clips {
+    gap: 8px;
+  }
+  #clips button {
+    font-size: 12px;
+  }
+  #controls {
+    display: block;
+  }
+  .actions {
+    display: grid;
+  }
+  .actions button {
+    font-size: 13px;
+  }
+  .label {
+    font-size: 10px;
+  }
+}
