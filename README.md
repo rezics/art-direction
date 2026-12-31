@@ -8,6 +8,17 @@
 
 A kitten raises a paw. The toy tips and rolls back. Hold that action constant and four different decisions become visible. Where do the pixels break? How high is the paw above the paper? Which pose gets held? Where does the blue plate end?
 
+## Choose a medium
+
+[Try a brief](https://rezics.github.io/art-direction/gallery/director.html) to shortlist two or three directions. Change the movement, amount of text or effort and inspect the changed recommendations. [Art Director](skills/rezics-art-director/SKILL.md) can plan trials for an agent, record a visual decision and check continuity across later shots.
+
+From an extracted edition or checkout, use Node.js to install only the packs you choose. This command refuses to replace an existing installation.
+
+```sh
+node tools/install.mjs --list
+node tools/install.mjs --dest "$HOME/.agents/skills" rezics-art-director paper cel
+```
+
 ## Draw something new
 
 1. Open [the gallery](https://rezics.github.io/art-direction/) or download and extract an offline edition. No server is needed. Each direction includes three original shots. Select **Show fault**, scrub the timeline, then move the comparison line.
@@ -24,10 +35,10 @@ A kitten raises a paw. The toy tips and rolls back. Hold that action constant an
 
 | No. | Direction | Try it |
 | --- | --- | --- |
-| 01 | [Pixel art](skills/rezics-pixel-art/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-pixel-art/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.1.0/rezics-pixel-art.zip) |
-| 07 | [Cut paper](skills/rezics-cut-paper/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cut-paper/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.1.0/rezics-cut-paper.zip) |
-| 13 | [Risograph](skills/rezics-risograph/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-risograph/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.1.0/rezics-risograph.zip) |
-| 16 | [Cel animation](skills/rezics-cel-animation/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cel-animation/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.1.0/rezics-cel-animation.zip) |
+| 01 | [Pixel art](skills/rezics-pixel-art/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-pixel-art/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.2.0/rezics-pixel-art.zip) |
+| 07 | [Cut paper](skills/rezics-cut-paper/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cut-paper/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.2.0/rezics-cut-paper.zip) |
+| 13 | [Risograph](skills/rezics-risograph/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-risograph/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.2.0/rezics-risograph.zip) |
+| 16 | [Cel animation](skills/rezics-cel-animation/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cel-animation/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.2.0/rezics-cel-animation.zip) |
 
 <!-- /directions -->
 

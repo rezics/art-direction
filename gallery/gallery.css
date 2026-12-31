@@ -222,3 +222,26 @@ footer span {
     font-size: 14px;
   }
 }
+.image canvas {
+  position: absolute;
+  inset: 0;
+}
+@media (min-width: 1081px) {
+  #plates:has(article:nth-child(6)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 360px) {
+  nav {
+    gap: 8px;
+  }
+  header {
+    gap: 8px;
+  }
+  .word {
+    font-size: 14px;
+  }
+  nav a {
+    font-size: 11px;
+  }
+}

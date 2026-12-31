@@ -4,6 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { launch } from './capture.mjs';
 import { study, picture } from './frames.mjs';
+import { profiles } from '../skills/rezics-art-director/scripts/profiles.mjs';
 import { root, packs, version } from './catalog.mjs';
 
 const dir = join(root, 'gallery/plates');
@@ -44,7 +45,7 @@ try {
 const source =
   '// Generated from the study sources by tools/gallery.mjs\n' +
   'globalThis.ArtLibrary = ' +
-  JSON.stringify({ version, index }, null, 2) +
+  JSON.stringify({ version, index, profiles: profiles.filter((p) => packs.some((d) => d.id === p.id)) }, null, 2) +
   ';\n';
 writeFileSync(join(root, 'gallery/catalogue.js'), source);
 console.log('Rendered', index.length, 'directions');
@@ -66,5 +67,8 @@ const rows = index.map(
     p.folder +
     '.zip) |',
 );
-const section = '<!-- directions -->\n\n| No. | Direction | Try it |\n| --- | --- | --- |\n' + rows.join('\n') + '\n\n<!-- /directions -->';
+const section =
+  '<!-- directions -->\n\n| No. | Direction | Try it |\n| --- | --- | --- |\n' +
+  rows.join('\n') +
+  '\n\n<!-- /directions -->';
 writeFileSync(readme, md.replace(/<!-- directions -->[\s\S]*?<!-- \/directions -->/, section));

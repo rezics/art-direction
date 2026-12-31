@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Art Director"
+  short_description: "Compare art directions and set continuity rules"
+  default_prompt: "Use $rezics-art-director to try several installed directions on the same subject, choose a lead and write an art bible."

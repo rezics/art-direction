@@ -1,0 +1,15 @@
+{
+  "lead": "paper",
+  "support": {"cel": "mitten contour"},
+  "palette": {
+    "ink": "#102e3a",
+    "stock": "#fff3cf",
+    "fur": "#e88034",
+    "bird": "#d94736",
+    "sea": "#1d706a"
+  },
+  "measurements": {
+    "foreheadStripes": 3,
+    "mittenContourPxAt960": 2.5
+  }
+}

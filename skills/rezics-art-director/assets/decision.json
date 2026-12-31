@@ -1,0 +1,49 @@
+{
+  "subject": "A ginger kitten raises a mitten toward a rocking bird on a seaside windowsill",
+  "evidence": {
+    "paper": {
+      "file": "mitten.png",
+      "view": "Top left, frame 30",
+      "observed": "The raised mitten casts a shadow below the cheek. The warm hill bands echo the fur, but the cream mitten nearly merges with the muzzle along the top edge."
+    },
+    "cel": {
+      "file": "mitten.png",
+      "view": "Top middle, frame 30",
+      "observed": "A dark line separates the mitten from the muzzle. The crisp white clouds and sky pull more attention above the gaze than the paper sky does."
+    },
+    "riso": {
+      "file": "mitten.png",
+      "view": "Top right, frame 30",
+      "observed": "The red sun balances the red kitten. At this scale the dots inside the pads compete with the whiskers for attention."
+    }
+  },
+  "lead": "paper",
+  "because": "Lifted edges make the toy and the kitten feel touchable. Both stay clear of the warm background without outlining the entire scene.",
+  "support": {
+    "cel": {
+      "role": "mitten contour",
+      "limit": "Use one tapered ink arc where cream meets cream. The second arc in the right column darkens the wrist. Stop at the whiskers. Keep the bird, room and all other edges in cut paper."
+    }
+  },
+  "palette": {
+    "ink": "#102e3a",
+    "stock": "#fff3cf",
+    "fur": "#e88034",
+    "bird": "#d94736",
+    "sea": "#1d706a"
+  },
+  "art": {
+    "composition": "Hold the kitten on the left and the bird low on the right. Keep the sight line clear of the window frame.",
+    "shape": "Repeat the bird's circle in the pads and sun. Keep the three forehead stripes and two leaf-shaped head feathers.",
+    "light": "Light from upper left. Cast one soft shadow below and to the right of each raised edge.",
+    "surface": "Fine paper fibre follows each sheet. Keep the pads flat and unscreened.",
+    "type": "Keep the picture wordless. Place the library label outside the frame.",
+    "motion": "Use the held anticipation pose. A motion adaptation needs a fresh contact trial.",
+    "avoid": "No full ink contour, duplicate drop shadows or extra detail across the gaze."
+  },
+  "ranges": {
+    "foreheadStripes": [3, 3],
+    "mittenContourPxAt960": [2, 3]
+  },
+  "review": "Compare the single arc in the middle column with the plain paper version at 960, 240 and 180 pixels wide. Follow the gaze from eyes to pads to beak. If the arc looks like a fourth whisker, shorten it and repeat. Check the next card alongside this one."
+}

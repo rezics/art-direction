@@ -1,5 +1,9 @@
 # Releases
 
+## 0.2.0 · Direct a trial
+
+Choose a medium in the [visual planner](https://rezics.github.io/art-direction/gallery/director.html) and compare the first two candidates against one action. The Art Director Skill uses the same rules offline, verifies the presence of each requested pack and records decisions from the artist's actual trial sheets. A local installer accepts named packs or the whole edition and preserves existing installations.
+
 ## 0.1.0 · Four ways to draw a gesture
 
 The first four installable folders cover pixel art, cut paper, cel animation and two-ink printing. Twelve new animations pair an authored shot with a deliberate failure. A second maker tests each brush on the same six-second wind brief. A separate shared stage shows how a single rig reads in four treatments.

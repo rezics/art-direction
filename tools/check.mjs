@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { siteCheck } from './site-check.mjs';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 import { launch, stage, init, proof } from './capture.mjs';
@@ -168,7 +169,10 @@ for (const folder of args.only ? selection.map((p) => p.folder) : folderNames) f
 const browser = await launch();
 let inspected = 0;
 try {
-  if (!args.only) await commonChecks(browser);
+  if (!args.only) {
+    await commonChecks(browser);
+    await siteCheck(browser);
+  }
   for (const entry of selection) {
     for (const wind of args.author ? [false] : [false, true]) {
       const { page, data } = await study(browser, entry, { test: !wind, wind });

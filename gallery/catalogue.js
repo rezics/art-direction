@@ -1,6 +1,6 @@
 // Generated from the study sources by tools/gallery.mjs
 globalThis.ArtLibrary = {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "index": [
     {
       "id": "pixel",
@@ -196,6 +196,100 @@ globalThis.ArtLibrary = {
           "note": "The bell plunges into the bay. Its underwater rebound leads the last falling beads of spray."
         }
       ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": "pixel",
+      "slug": "pixel-art",
+      "content": [
+        "character",
+        "landscape",
+        "interface"
+      ],
+      "mood": [
+        "playful",
+        "retro",
+        "bright"
+      ],
+      "motion": [
+        "still",
+        "loop",
+        "action"
+      ],
+      "copy": "short",
+      "cost": "low",
+      "trial": "Reduce the gesture to a few clusters and show it at integer scale.",
+      "watch": "Check the smallest silhouette gap on every held frame. Budget for redrawing diagonals."
+    },
+    {
+      "id": "paper",
+      "slug": "cut-paper",
+      "content": [
+        "character",
+        "landscape",
+        "object"
+      ],
+      "mood": [
+        "tender",
+        "playful",
+        "warm",
+        "tactile"
+      ],
+      "motion": [
+        "still",
+        "loop",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Separate the two focal shapes by lifting one cut edge into the light.",
+      "watch": "Keep one light direction. A second shadow can look like a second limb."
+    },
+    {
+      "id": "cel",
+      "slug": "cel-animation",
+      "content": [
+        "character",
+        "object"
+      ],
+      "mood": [
+        "playful",
+        "bright",
+        "dramatic",
+        "tender"
+      ],
+      "motion": [
+        "still",
+        "loop",
+        "action"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Stage the action in silhouette and resolve the contact with one weighted contour.",
+      "watch": "Check the drawing before and after contact. Each new pose adds cleanup work."
+    },
+    {
+      "id": "riso",
+      "slug": "risograph",
+      "content": [
+        "type",
+        "object",
+        "character"
+      ],
+      "mood": [
+        "bold",
+        "retro",
+        "playful"
+      ],
+      "motion": [
+        "still",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Make one spot ink carry the focal shape and reserve the overlap for its deepest value.",
+      "watch": "Compare the plates alone. A shifted screen can fill small counters or crawl in motion."
     }
   ]
 };

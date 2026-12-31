@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Choose a direction / REZICS</title>
+    <link rel="stylesheet" href="gallery.css" />
+    <link rel="stylesheet" href="director.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="word" href="../index.html">REZICS</a>
+        <a class="crumb" href="../index.html">Art Direction</a>
+        <nav aria-label="Collection">
+          <a href="compare.html">Compare</a>
+          <a href="../index.html#install">Install</a>
+          <a id="repo" href="https://github.com/rezics/art-direction">Source ↗</a>
+        </nav>
+      </header>
+      <div class="mast">
+        <h1>Choose a direction</h1>
+        <p>Art Director</p>
+      </div>
+      <div class="setup">
+        <form id="brief">
+          <div class="top">
+            <h2>Brief</h2>
+            <button type="reset">Reset</button>
+          </div>
+          <label
+            >Subject
+            <select name="content"></select
+          ></label>
+          <label
+            >Feeling
+            <select name="mood"></select
+          ></label>
+          <label
+            >Movement
+            <select name="motion">
+              <option value="still">Still frame</option>
+              <option value="action">Physical action</option>
+              <option value="loop" selected>Loop</option>
+              <option value="reveal">Reveal</option>
+            </select></label
+          >
+          <label
+            >Text
+            <select name="density">
+              <option value="none">No copy</option>
+              <option value="short">A line or label</option>
+              <option value="long">Several lines</option>
+            </select></label
+          >
+          <label
+            >Effort
+            <select name="budget">
+              <option value="low">Quick sketch</option>
+              <option value="medium" selected>Finished study</option>
+              <option value="high">Full production</option>
+            </select></label
+          >
+          <a href="compare.html#wind" id="pair">Compare the first two ↗</a>
+        </form>
+        <section aria-label="Suggested trials">
+          <div id="results"></div>
+          <p id="summary" role="status"></p>
+        </section>
+      </div>
+      <section class="install">
+        <h2>Try it on your shot</h2>
+        <div>
+          <p>
+            Keep one action and one camera angle. Draw the contact frame in each medium. Inspect the silhouette at
+            180 pixels wide, then watch the movement at the intended size. Save a strength and a weakness for each.
+          </p>
+          <p>
+            The ranking uses the Art Director Skill's local rules. Each image is an existing example. The brief
+            stays in this tab.
+          </p>
+          <a id="get" href="../skills/rezics-art-director/SKILL.md">Get the Art Director Skill ↗</a>
+        </div>
+      </section>
+      <footer>
+        <span>REZICS Art Direction</span><a href="../index.html">All directions</a
+        ><a href="../LICENSE">AGPL-3.0-only</a>
+      </footer>
+    </main>
+    <script src="catalogue.js"></script>
+    <script src="../skills/rezics-art-director/scripts/rank.js"></script>
+    <script src="director.js"></script>
+  </body>
+</html>
