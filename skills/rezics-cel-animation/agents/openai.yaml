@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Cel Animation"
+  short_description: "Draw expressive poses and curved ink trails"
+  default_prompt: "Use $rezics-cel-animation to animate a fast gesture with held poses, tapered ink and a clean point of contact."
