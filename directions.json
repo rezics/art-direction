@@ -1,0 +1,146 @@
+[
+  {
+    "number": "01",
+    "id": "pixel",
+    "slug": "pixel-art",
+    "name": "Pixel art",
+    "global": "RezicsPixel",
+    "since": "0.1.0"
+  },
+  {
+    "number": "07",
+    "id": "paper",
+    "slug": "cut-paper",
+    "name": "Cut paper",
+    "global": "RezicsPaper",
+    "since": "0.1.0"
+  },
+  {
+    "number": "16",
+    "id": "cel",
+    "slug": "cel-animation",
+    "name": "Cel animation",
+    "global": "RezicsCel",
+    "since": "0.1.0"
+  },
+  {
+    "number": "13",
+    "id": "riso",
+    "slug": "risograph",
+    "name": "Risograph",
+    "global": "RezicsRiso",
+    "since": "0.1.0"
+  },
+  {
+    "number": "02",
+    "id": "editorial",
+    "slug": "editorial",
+    "name": "Editorial typography",
+    "global": "RezicsEditorial",
+    "since": "0.3.0"
+  },
+  {
+    "number": "03",
+    "id": "constellations",
+    "slug": "constellations",
+    "name": "Constellations of type",
+    "global": "RezicsConstellations",
+    "since": "0.3.0"
+  },
+  {
+    "number": "05",
+    "id": "swiss",
+    "slug": "swiss-grid",
+    "name": "Swiss grid",
+    "global": "RezicsSwiss",
+    "since": "0.3.0"
+  },
+  {
+    "number": "06",
+    "id": "blueprint",
+    "slug": "technical-drawing",
+    "name": "Technical drawing",
+    "global": "RezicsBlueprint",
+    "since": "0.3.0"
+  },
+  {
+    "number": "04",
+    "id": "lithograph",
+    "slug": "lithograph",
+    "name": "Railway lithograph",
+    "global": "RezicsLithograph",
+    "since": "0.4.0"
+  },
+  {
+    "number": "10",
+    "id": "ink",
+    "slug": "ink-landscape",
+    "name": "Ink landscape",
+    "global": "RezicsInk",
+    "since": "0.4.0"
+  },
+  {
+    "number": "11",
+    "id": "graphite",
+    "slug": "graphite",
+    "name": "Graphite",
+    "global": "RezicsGraphite",
+    "since": "0.4.0"
+  },
+  {
+    "number": "12",
+    "id": "woodblock",
+    "slug": "woodblock",
+    "name": "Colour woodblock",
+    "global": "RezicsWoodblock",
+    "since": "0.4.0"
+  },
+  {
+    "number": "14",
+    "id": "linocut",
+    "slug": "linocut",
+    "name": "Linocut",
+    "global": "RezicsLinocut",
+    "since": "0.4.0"
+  },
+  {
+    "number": "15",
+    "id": "ephemera",
+    "slug": "ephemera",
+    "name": "Printed ephemera",
+    "global": "RezicsEphemera",
+    "since": "0.5.0"
+  },
+  {
+    "number": "17",
+    "id": "silhouette",
+    "slug": "silhouette",
+    "name": "Silhouette theatre",
+    "global": "RezicsSilhouette",
+    "since": "0.5.0"
+  },
+  {
+    "number": "08",
+    "id": "wood",
+    "slug": "painted-wood",
+    "name": "Painted wood",
+    "global": "RezicsWood",
+    "since": "0.6.0"
+  },
+  {
+    "number": "09",
+    "id": "embroidery",
+    "slug": "embroidery",
+    "name": "Embroidered patch",
+    "global": "RezicsEmbroidery",
+    "since": "0.6.0"
+  },
+  {
+    "number": "18",
+    "id": "axonometric",
+    "slug": "axonometric",
+    "name": "Axonometric miniature",
+    "global": "RezicsAxonometric",
+    "since": "0.6.0"
+  }
+]
