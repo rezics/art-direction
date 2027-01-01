@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Gouache"
+  short_description: "Paint atmospheric backgrounds for animated scenes"
+  default_prompt: "Use $rezics-gouache to paint an original animated background with layered brushwork, moving light and a clear story beat."

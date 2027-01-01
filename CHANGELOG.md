@@ -1,5 +1,9 @@
 # Releases
 
+## 0.8.0 · Ink, weather and the turn of a page
+
+Three new directions extend cel animation into dry ink, gouache backgrounds and motion manga. Nine actions include a corrected drawing and a deliberate failure at the same instant. Change the force of a stroke, the depth of a painted plane or the panel that carries the impact. One Gust gathers all twenty-one independent takes on the six-second umbrella brief in seven synchronised chapters.
+
 ## 0.7.0 · One scene, five prints
 
 Render an original crane or open a local Blender scene. Draw with geometry, illumination and motion passes, replay the EXRs and pick up interrupted work at the last verified frame. Compare five treatments and the source view during flight. A second study applies the same pipeline to the wooden finch. Export individual films or rebuild the twelve-second comparison edit.

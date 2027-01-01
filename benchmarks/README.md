@@ -30,6 +30,15 @@ Each transfer uses a copy of a different author's Skill, its brush and its techn
 | [Painted wood](wind/wood.js) | Shaped panels, wood grain, brass fittings and simulated lighting | The new sailor duck uses a jointed sleeve and a hand-linked shaft. Side-view boards reverse independently. |
 | [Embroidered patch](wind/embroidery.js) | Felt, fill, satin, crossbars and running stitches | The moving canopy needed projected stitch endpoints. The public paths() method now exposes independent copies for the next drawing. |
 | [Axonometric miniature](wind/axonometric.js) | Axonometric projection, solids, faces and contact shadows | The pier, sailor, gripping arms, spray and curved ribs use new geometry. The 2D artist still controls the order of surfaces. |
+| [Dry ink animation](wind/dryink.js) | Pressure, dry brush tails and timed exposure | The sailor keeps the shaft in a moving hand. The arm, collar and trailing fibres have different stopping times. |
+| [Gouache backgrounds](wind/gouache.js) | Painted planes, layered brush marks and a moving light | The courier and red scarf needed clean space between grasses and spray. Caching the painted layers adds an initial pause on slower devices. |
+| [Motion manga](wind/manga.js) | Pressure strokes, hatching, screens, gutters and abrupt panel cuts | Eye, grip and rib close-ups carry the snap. The curved handle briefly leaves the crop, while the gripping hand remains attached. |
+
+## Watch all twenty-one
+
+[One Gust](https://github.com/rezics/art-direction/releases/download/v0.8.0/one-gust.mp4) shows three complete six-second films at a time. The seven chapters run for 42 seconds. Each begins at frame 0 of its three studies. The timing and camera inside each drawing belong to its author.
+
+![Six takes on the same umbrella](../gallery/compare/one-gust.webp)
 
 ## Reproduce a result
 

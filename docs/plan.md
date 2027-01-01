@@ -23,7 +23,6 @@ The library owns the medium. A production owns its script, characters, screen ed
 
 For the wind study a gust catches a red umbrella, turns it inside out and the owner pulls it back. The handle must stay in the hand. A diagram can explain the mechanism and a headline can carry the change of pressure. Keep the action legible with sound off. The open study becomes training material once published, so use a different subject for future blind tests.
 
-
 ## Release sequence
 
 | Release | Work | Decision it should make easier |
@@ -35,10 +34,11 @@ For the wind study a gust catches a red umbrella, turns it inside out and the ow
 | 0.5 | 15 Printed ephemera, 17 Silhouette theatre | Can a tear, hinge or obstruction reveal the story? |
 | 0.6 | 08 Painted wood, 09 Embroidered patch, 18 Axonometric miniature. Real Blender geometry, editable timelines, browser studies | What must exist in space for light and movement to make sense? |
 | 0.7 | Scene passes and stylised rendering across five media | Can we change the drawing treatment without losing perspective, light or timing? |
-| 1.0 | Eighteen directions, director, stable entry points, installable archives, evidence and an offline reader | Can someone reproduce a shot and make an unfamiliar one outside the repository? |
+| 0.8 | 19 Dry ink animation, 20 Gouache backgrounds, 21 Motion manga. A seven-chapter comparison film | Which visual decisions carry pressure, weather and the turn of a page? |
+| 0.9 | Browser modules, typed brushes, clip seeking and integration tests | Can a project import a single direction and reproduce the studied frames without global scripts? |
+| 1.0 | Twenty-one directions, director, editable shots, stable entry points, installable archives, evidence and an offline reader | Can someone reproduce a shot and make an unfamiliar one outside the repository? |
 
 Numbers identify plates in a collection. They do not prescribe production order. The [catalogue](../directions.json) carries introduction versions separately.
-
 
 ## Authoring method
 

@@ -142,5 +142,29 @@
     "name": "Axonometric miniature",
     "global": "RezicsAxonometric",
     "since": "0.6.0"
+  },
+  {
+    "number": "19",
+    "id": "dryink",
+    "slug": "dry-ink",
+    "name": "Dry ink animation",
+    "global": "RezicsDryInk",
+    "since": "0.8.0"
+  },
+  {
+    "number": "20",
+    "id": "gouache",
+    "slug": "gouache",
+    "name": "Gouache backgrounds",
+    "global": "RezicsGouache",
+    "since": "0.8.0"
+  },
+  {
+    "number": "21",
+    "id": "manga",
+    "slug": "motion-manga",
+    "name": "Motion manga",
+    "global": "RezicsManga",
+    "since": "0.8.0"
   }
 ]

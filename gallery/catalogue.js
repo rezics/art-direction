@@ -1,6 +1,6 @@
 // Generated from the study sources by tools/gallery.mjs
 globalThis.ArtLibrary = {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "index": [
     {
       "id": "pixel",
@@ -879,6 +879,156 @@ globalThis.ArtLibrary = {
           "note": "Follow a red band through one turn of this 2D mill. The canvas sails stay in a vertical plane above the waving crop."
         }
       ]
+    },
+    {
+      "id": "dryink",
+      "folder": "rezics-dry-ink",
+      "number": "19",
+      "name": "Dry ink animation",
+      "blurb": "A few broken strokes give flat shapes depth and carry a gesture past its stop.",
+      "clips": [
+        {
+          "id": "line-of-flight",
+          "title": "Line of flight",
+          "frames": 120,
+          "hero": 44,
+          "events": [
+            30,
+            36,
+            44,
+            48,
+            55,
+            86
+          ],
+          "note": "A gust straightens the kite line. The fist holds for four frames while the hair and split streamers carry the pull."
+        },
+        {
+          "id": "copper-run",
+          "title": "Copper run",
+          "frames": 96,
+          "hero": 42,
+          "events": [
+            27,
+            32,
+            42,
+            54,
+            57,
+            65
+          ],
+          "note": "A rooftop runner clears the alley at dusk. Follow the hind paw’s arc, then watch the leading paw stay planted as the roof slides by."
+        },
+        {
+          "id": "sounding",
+          "title": "Sounding",
+          "frames": 144,
+          "hero": 58,
+          "events": [
+            20,
+            39,
+            58,
+            75,
+            78,
+            88,
+            105
+          ],
+          "note": "A humpback turns above a fishing boat. Its weight stops for four frames on reentry while a second sheet of spray climbs past it."
+        }
+      ]
+    },
+    {
+      "id": "gouache",
+      "folder": "rezics-gouache",
+      "number": "20",
+      "name": "Gouache backgrounds",
+      "blurb": "Opaque brushwork, shifting light and overlapping planes give animated places a sense of weather.",
+      "clips": [
+        {
+          "id": "last-squall",
+          "title": "The last squall",
+          "frames": 168,
+          "hero": 131,
+          "events": [
+            24,
+            71,
+            131
+          ],
+          "note": "A red sail catches the sun as the rain lifts off the headland. Follow the broken reflection from the rolling hull down into the cooler water."
+        },
+        {
+          "id": "beech-bridge",
+          "title": "The beech bridge",
+          "frames": 192,
+          "hero": 96,
+          "events": [
+            43,
+            96,
+            149
+          ],
+          "note": "A patch of sun accompanies a cyclist across the mossy arch. Watch it land on the road while the rider stays clear against the bright air."
+        },
+        {
+          "id": "a-pane-between-us",
+          "title": "A pane between us",
+          "frames": 168,
+          "hero": 77,
+          "events": [
+            65,
+            92,
+            131
+          ],
+          "note": "A fox raises a paw in the first snow. A house cat answers a beat later, linked to its visitor by a pool of amber light."
+        }
+      ]
+    },
+    {
+      "id": "manga",
+      "folder": "rezics-motion-manga",
+      "number": "21",
+      "name": "Motion manga",
+      "blurb": "Angle the gutters, hold a look and let the action break through the ink.",
+      "clips": [
+        {
+          "id": "one-stride",
+          "title": "One stride clear",
+          "frames": 120,
+          "hero": 60,
+          "events": [
+            12,
+            36,
+            60,
+            84
+          ],
+          "note": "Follow the spike down into the track and the fist up beside the face. The field slips back as the wider panel opens."
+        },
+        {
+          "id": "last-train",
+          "title": "The last carriage",
+          "frames": 144,
+          "hero": 61,
+          "events": [
+            13,
+            44,
+            61,
+            91,
+            119
+          ],
+          "note": "A single wave appears in the carriage window and the watching eye. Hold the glance while the train accelerates, then let one drop break the rule."
+        },
+        {
+          "id": "upstream",
+          "title": "Above the falls",
+          "frames": 144,
+          "hero": 64,
+          "events": [
+            29,
+            48,
+            64,
+            77,
+            103
+          ],
+          "note": "The tail pushes against the current, then sweeps behind the turning head. Let the leap cross two cuts before the front wave takes the fish back."
+        }
+      ]
     }
   ],
   "profiles": [
@@ -1275,6 +1425,70 @@ globalThis.ArtLibrary = {
       "cost": "high",
       "trial": "Expose the main action on the nearest plane and keep the projected axes fixed.",
       "watch": "Check occlusion at the back corner. Additional visible faces multiply drawing work."
+    },
+    {
+      "id": "dryink",
+      "slug": "dry-ink",
+      "content": [
+        "character",
+        "object"
+      ],
+      "mood": [
+        "dramatic",
+        "bold",
+        "tactile"
+      ],
+      "motion": [
+        "action",
+        "loop"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Hold the contact silhouette before carrying just one ragged stroke through the release.",
+      "watch": "Check the root of every streak against the moving limb. Keep bristle gaps out of the face."
+    },
+    {
+      "id": "gouache",
+      "slug": "gouache",
+      "content": [
+        "landscape",
+        "character"
+      ],
+      "mood": [
+        "quiet",
+        "warm",
+        "poetic"
+      ],
+      "motion": [
+        "still",
+        "loop",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "high",
+      "trial": "Block three depths in opaque colour, then test a moving patch of light on the middle ground.",
+      "watch": "Paint the environment once at the intended size. Leave a quiet opening for the action."
+    },
+    {
+      "id": "manga",
+      "slug": "motion-manga",
+      "content": [
+        "character",
+        "type"
+      ],
+      "mood": [
+        "dramatic",
+        "playful",
+        "bold"
+      ],
+      "motion": [
+        "action",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "medium",
+      "trial": "Cut from a close detail to a single decisive pose. Hold the eye line across the panel seam.",
+      "watch": "Check the dot screen at thumbnail size. Keep speed lines clear of the grip and the gaze."
     }
   ]
 };

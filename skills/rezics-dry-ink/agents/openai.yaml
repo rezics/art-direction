@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Dry Ink"
+  short_description: "Animate flat planes with selective dry brush lines"
+  default_prompt: "Use $rezics-dry-ink to stage a new animated action with broken contours, held contact and trailing motion."

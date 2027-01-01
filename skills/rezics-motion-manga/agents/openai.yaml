@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Motion Manga"
+  short_description: "Direct animated panels with pressure ink and screentone"
+  default_prompt: "Use $rezics-motion-manga to stage an original action in animated ink panels."

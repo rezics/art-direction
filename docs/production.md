@@ -28,6 +28,15 @@ npm run proof -- cut-paper
 
 Use **Copy settings** in a lab and save the resulting JSON in a file. `npm run study -- --settings my-shot.json` replays the selected corrected frame as a PNG. Remove the frame field from the JSON to render a movie. Choose a clip identifier from [the catalogue](../gallery/catalogue.js). A clip accepts integers from zero to one less than its frame count. Typography uses the browser's local fonts. Expect metrics, antialiasing and small marks to vary across platforms.
 
+## Edit the comparison reel
+
+```sh
+npm run study -- --style all --clip wind --output out/wind
+npm run reel
+```
+
+The [edit list](../tools/reel.mjs) groups the twenty-one films into seven related chapters. The edit checks that every direction is present exactly once and every input contains 144 frames at 24 fps. Keep the six-second drawings intact when changing groups. `--input` selects a different directory of movies and `--output` sets the destination path. The default is `out/one-gust.mp4`.
+
 ## Rebuild a model
 
 [Material studies](../gallery/models.html) plays actual Cycles renders. The web labs linked under **2D studies** use separate illustrations. The [model release](https://github.com/rezics/art-direction/releases/tag/v0.6.0) includes editable project archives and H.264 masters. Model frame numbers run from 1 to 120. Use the frame strip, arrow keys or cue names to inspect an event. **Play** starts at frame 1 when the poster is visible.
