@@ -1,5 +1,9 @@
 # Releases
 
+## 0.7.0 · One scene, five prints
+
+Render an original crane or open a local Blender scene. Draw with geometry, illumination and motion passes, replay the EXRs and pick up interrupted work at the last verified frame. Compare five treatments and the source view during flight. A second study applies the same pipeline to the wooden finch. Export individual films or rebuild the twelve-second comparison edit.
+
 ## 0.6.0 · Model the hidden side
 
 A wind-up finch, an embroidered moth and an assembling coastal station each have a 120-frame Blender timeline, a reproducible scene builder, a playable Cycles preview and a 1080p master. Nine separate Canvas studies demonstrate the same materials in two dimensions. Project archives preserve the geometry and keyframes. The embroidery brush now exposes a copy of its stitch paths for projection onto a moving surface.

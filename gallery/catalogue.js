@@ -1,6 +1,6 @@
 // Generated from the study sources by tools/gallery.mjs
 globalThis.ArtLibrary = {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "index": [
     {
       "id": "pixel",

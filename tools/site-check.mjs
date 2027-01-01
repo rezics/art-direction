@@ -69,6 +69,36 @@ export async function siteCheck(browser) {
       assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth));
     }
   }
+  await page.getByRole('link', { name: 'Prints', exact: true }).click();
+  assert.equal(await page.locator('#right option').count(), 12);
+  await page.click('#play');
+  await page.waitForFunction(() => Number(document.getElementById('seek').value) > 3);
+  await page.click('#play');
+  await page.click('#swap');
+  await page.getByRole('button', { name: 'Show Normals on the right' }).click();
+  assert.equal(await page.locator('#right').inputValue(), '7');
+  await page.locator('#split').focus();
+  await page.keyboard.press('Home');
+  assert.equal(await page.locator('#split').inputValue(), '0');
+  for (const width of [320, 560, 1366]) {
+    await page.setViewportSize({ width, height: 800 });
+    assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth));
+  }
+  await page.click('#finch');
+  await page.locator('#timeline').waitFor({ state: 'hidden' });
+  assert.match(await page.locator('#archive').getAttribute('href'), /finch-prints\.zip$/);
+  await page.click('#crane');
+  await page.locator('#seek').waitFor();
+  // A seek before pressing Play must load the right frame, including after changing shots.
+  await page.locator('#seek').evaluate((el) => {
+    el.value = '25';
+    el.dispatchEvent(new Event('input'));
+  });
+  await page.waitForFunction(() => {
+    const v = document.querySelector('video');
+    return v.readyState >= 2 && !v.seeking && Math.floor(v.currentTime * 24) === 24;
+  });
+  assert.ok(await page.locator('#problem').isHidden());
   page.clean();
   await page.close();
 }

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Five prints / REZICS Art Direction</title>
+    <link rel="stylesheet" href="gallery.css" />
+    <link rel="stylesheet" href="press.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="word" href="../index.html">REZICS</a><a class="crumb" href="../index.html">Art Direction</a>
+        <nav aria-label="Collection">
+          <a href="../index.html">Gallery</a><a href="models.html">Models</a><a href="compare.html">Compare</a>
+        </nav>
+      </header>
+      <div class="mast">
+        <h1>One scene, five prints</h1>
+        <p>Blender / Cycles</p>
+      </div>
+      <div class="shots" aria-label="Scene">
+        <a href="#crane" id="crane">The Reed Gate <span>48 frames</span></a>
+        <a href="#finch" id="finch">Wind-up finch <span>Still</span></a>
+      </div>
+      <div class="layout">
+        <section class="bench" aria-label="Compare two views">
+          <div class="choose">
+            <label
+              >Left
+              <select id="left"></select
+            ></label>
+            <button type="button" id="swap" aria-label="Swap views" title="Swap views">⇄</button>
+            <label
+              >Right
+              <select id="right"></select
+            ></label>
+          </div>
+          <div id="picture">
+            <canvas id="sheet" width="960" height="540" role="img" aria-label="Two print treatments"></canvas>
+            <div class="bar" aria-hidden="true"></div>
+            <input
+              id="split"
+              aria-label="Percent of the left view revealed"
+              type="range"
+              min="0"
+              max="100"
+              value="46"
+            />
+          </div>
+          <video id="film" hidden playsinline muted loop preload="none"></video>
+          <div id="timeline">
+            <button type="button" id="play">Play</button>
+            <input id="seek" aria-label="Frame" type="range" min="1" max="48" value="1" />
+            <output id="frame" for="seek">01 / 48</output>
+          </div>
+          <p id="problem" role="alert" hidden></p>
+          <p id="observe"></p>
+        </section>
+        <aside>
+          <div>
+            <div class="heading">
+              <h2>Prints</h2>
+              <span>Set the right view</span>
+            </div>
+            <div class="grid" id="views"></div>
+          </div>
+          <div>
+            <div class="heading">
+              <h2>Passes</h2>
+              <span>Preview colours</span>
+            </div>
+            <div class="grid" id="passes"></div>
+          </div>
+        </aside>
+      </div>
+      <div class="workshop">
+        <h2>Print your own shot</h2>
+        <div>
+          <p>
+            Export camera depth, normals, light, object identity and motion from a Blender scene. Keep the camera
+            move. Change the paper, edges or ink.
+          </p>
+          <p>
+            <a href="../packages/blender/README.md" id="instructions">Artist’s guide</a>
+            <a id="project">Editable scene ↓</a> <a id="archive">Full comparison ↓</a>
+          </p>
+        </div>
+      </div>
+      <footer>
+        <span>REZICS Art Direction</span><a href="../index.html">Gallery</a><a href="../LICENSE">AGPL-3.0-only</a>
+      </footer>
+    </main>
+    <script src="press.js"></script>
+  </body>
+</html>

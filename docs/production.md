@@ -47,6 +47,23 @@ npm run models -- --input .temp/models --scene "$slug" --output .temp/previews
 
 Add `--draft` after the build script's output path for a lighting test. Omit `--output` on the last line to replace the corresponding gallery preview after reviewing the complete sequence. The movie uses a smaller raster for browser playback. Preserve the original frame files when making another delivery.
 
+## Use a different drawing treatment
+
+Open [the print bench](../gallery/press.html) to compare the crane in motion or inspect frame 21 of the wooden finch. The gallery uses one compressed stream for both sides. Every view occupies a separate rectangle in the same decoded picture. Use the original PNGs for colour, depth, vector or object measurements.
+
+The [Blender workshop](../packages/blender/README.md) covers the 3D source, pass conventions, five print methods, replay, interrupted sessions and limits. The following example makes a small version of the whole shot. Choose `--size 1920x1080 --scale 2 --samples 10` for the higher-resolution edition. Allow room for the PNGs and the temporal checkpoint. Retaining oversampled EXRs for a second print run can add more than 30 GiB.
+
+```sh
+python3 packages/blender/render.py --demo --frames 1:48 --size 640x360 \
+  --samples 5 --resume --save-demo --out .temp/flight
+python3 packages/blender/check.py .temp/flight --motion
+python3 packages/blender/movie.py .temp/flight --out out/movies
+npm run flight -- --input .temp/flight
+npm run prints -- --input .temp/flight --shot crane --output .temp/previews
+```
+
+`flight` edits the six views into a twelve-second loop. Each wipe follows the same wingbeat across the edit. `prints` builds the interactive gallery previews. For its second subject, render one frame of the finch with `--scene /path/to/painted-wood.blend --frames 21 --size 1280x720 --samples 40 --scale 2`, then use `--shot finch` on the resulting print directory. All source files for the illustrations and viewer are included in the offline edition. The original Blender projects, raw PNG sequences and 1080p films are separate release downloads.
+
 ## Inspect poses through MCP for Blender
 
 Use a disposable copy of the generated scene. In a separate Blender window with the add-on connected, check `get_addon_status`, then `get_scene_info`. Confirm the scene, camera and timeline. The builders reset a scene and belong in a fresh process. Keep the interactive review separate from the rebuild.
@@ -58,6 +75,7 @@ Call `look` with `mode="frames"`, `view="camera"`, `shading="solid"` and the fra
 | Wind-up finch | 1, 22, 45, 57 | Air under both feet, beak near the berry, moving key |
 | Moon moth | 1, 43, 83, 108 | Perimeter, fill angle, eyespots and thread highlights |
 | Coastal station | 1, 51, 82, 112 | Fixed coastline, clock clearance, train and platform |
+| The Reed Gate | 1, 13, 25, 37 | Raised feathers, level flight, downstroke, clearance across the sun |
 
 These local checks use the same geometry as the headless build. If no add-on is connected, render those frame numbers in Blender with `-f 1,22,45,57` for the finch and the corresponding numbers for each other scene. Keep review images beside the working copy.
 
