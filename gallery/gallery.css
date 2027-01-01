@@ -261,3 +261,19 @@ footer span {
     display: none;
   }
 }
+.install-jump {
+  display: none;
+}
+@media (max-width: 425px) {
+  .mast p:has(.install-jump) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .install-jump {
+    display: inline;
+    text-underline-offset: 2px;
+  }
+}

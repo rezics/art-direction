@@ -9,6 +9,9 @@
   byId('edition').textContent = 'v' + version;
   byId('source').href = link + '/tree/v' + version;
   byId('download').href = link + '/releases/tag/v' + version;
+  const files = link + '/releases/download/v' + version + '/';
+  byId('starters').href = files + 'editable-shots.zip';
+  byId('toolkit').href = files + 'rezics-art-direction-' + version + '.tgz';
   for (const p of index) {
     const plate = document.createElement('article');
     plate.id = p.id;

@@ -10,6 +10,27 @@ Each standalone folder includes its own `playground.html`, an original browser b
 
 For browser work, load the local classic script in `assets/` and follow its brush reference. It needs a Canvas 2D context. Examples are self-contained. Reuse the primitive that solves your drawing problem, then design the shape and the timing for your own shot.
 
+## Make an editable shot
+
+Download [the ready-to-edit projects](https://github.com/rezics/art-direction/releases/download/v1.0.0/editable-shots.zip) or use the following command in the source tree. Creating the shot needs Node.js. Editing and previewing a ready-made project requires only a text editor and a browser.
+
+```sh
+node tools/new-shot.mjs --style cel --out out/first-take
+```
+
+Open `out/first-take/index.html`. Play, step with the arrows or select a numbered cue. The preview opens paused on the hero. Save a full-size PNG with **Save PNG**. The adjacent Skill contains its own reference, working brush and three practice studies. Each project can be moved to another computer intact. The command refuses to overwrite an existing path.
+
+Replace `scene.js` to draw a different subject. The generated README includes a short example. Define `globalThis.RezicsTransfer` with a title, frame count, hero frame, optional event frames and a synchronous `paint(ctx, frame)`. Draw on a 960 × 540 logical stage. The caller handles scaling and clears the canvas. Integer frames start at zero. Drawing the same frame after a jump must reproduce it. Prefer explicit pose tables and seeded variation to an internal simulation clock.
+
+Keep `shot.json` and the Skill folder beside the scene. When using source tools to export a trusted project, pass the project directory. Both the preview and exporter load its own copy of the brush. Run from the repository root with the movie prerequisites below.
+
+```sh
+npm run study -- --project out/first-take --frame 24 --output out/cuts
+npm run study -- --project out/first-take --output out/cuts
+```
+
+This makes `cel-shot-24.png`, `cel-shot.webp` and `cel-shot.mp4`. Give each shot a different output directory. Do not mix `--project` with the catalogue selectors, a fault flag or a saved lab preset. The player uses the canvas font environment on the device where you open it.
+
 ## Render a movie
 
 The optional CLI requires Node.js 22.2 or newer, npm, Google Chrome or Chromium, and FFmpeg with libx264 for movies. Run `npm ci` from the repository root. If Chrome is outside the detected paths set `CHROME_PATH` to the executable, or install Chromium using the local `playwright-core` CLI. Set `FFMPEG_PATH` when needed. ImageMagick 7 is used by the proof-sheet command. ZIP packaging needs `zip` and `unzip`.
@@ -36,6 +57,16 @@ npm run reel
 ```
 
 The [edit list](../tools/reel.mjs) groups the twenty-one films into seven related chapters. The edit checks that every direction is present exactly once and every input contains 144 frames at 24 fps. Keep the six-second drawings intact when changing groups. `--input` selects a different directory of movies and `--output` sets the destination path. The default is `out/one-gust.mp4`.
+
+## Assemble a film library
+
+```sh
+npm run study -- --style all --output out/studies
+npm run films -- --set studies
+npm run films -- --set wind
+```
+
+Generate the wind movies first using the reel recipe above. The two archives in `out/films` contain the original encodes. Each includes a readable table and `index.json` with absolute zero-based start, still and cue frames inside each film. The exporter checks format, dimensions, frame count, frame rate and track count. It accepts `--input` and `--output` for alternate directories. Review a still from each chapter before delivery.
 
 ## Rebuild a model
 
@@ -97,7 +128,7 @@ Run `npm run toolkit` to prepare an installable `.tgz` in `out/toolkit`. Use `np
 - `npm run playgrounds` writes the standalone labs from [the template](../playground/lab.html), stylesheet and player. Each installed copy can run independently.
 - `npm run gallery` refreshes catalogue data and poster frames. Review changes before committing. The gallery only includes packs introduced by the current version.
 - `npm test` checks brush invariants and metadata, disconnected execution, seeks, resize and correction pairs. It opens each portable example and exercises playback, frame navigation, cue markers, reset and the wipe at narrow widths. `npm run test:deep` exercises every frame of the studies, their counterexamples and transfer tests. The tests catch regressions. Inspect accent placement, silence, contact and loop joins at playback speed as well.
-- `npm run bundle` assembles and tests the ZIP files in a versioned output directory. The offline edition includes editable sources, full licenses and the assets needed for the labs.
+- `npm run bundle` assembles and tests the ZIP files in a versioned output directory. The offline edition includes editable sources, full licenses and the assets needed for the labs. The same command assembles the independent projects in `editable-shots.zip`.
 - Use [the release plan](plan.md) to admit a direction. Keep examples free of project-specific imports, personal paths, private assets, fonts without redistribution rights, wall-clock animation and uncontrolled randomness.
 
 ## Provenance

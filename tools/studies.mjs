@@ -4,11 +4,13 @@ import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { launch, encoder } from './capture.mjs';
 import { pack, packs } from './catalog.mjs';
+import { project } from './new-shot.mjs';
 import { study, picture } from './frames.mjs';
 
 const { values: o } = parseArgs({
   options: {
     style: { type: 'string' },
+    project: { type: 'string' },
     clip: { type: 'string' },
     width: { type: 'string', default: '1920' },
     output: { type: 'string', default: 'out/studies' },
@@ -18,11 +20,17 @@ const { values: o } = parseArgs({
     settings: { type: 'string' },
   },
 });
+if (
+  o.project !== undefined &&
+  (!o.project || o.style !== undefined || o.clip !== undefined || o.fault || o.settings !== undefined)
+) {
+  throw Error('Use --project DIRECTORY with --width, --frame, --output or --stills');
+}
 const preset = o.settings ? JSON.parse(readFileSync(o.settings, 'utf8')) : {};
 const style = o.style ?? preset.style,
-  clip = o.clip ?? preset.clip,
+  clip = o.project ? 'shot' : (o.clip ?? preset.clip),
   frame = o.frame ?? preset.frame;
-const entries = style === 'all' ? packs : [pack(style)];
+const entries = o.project ? [project(o.project)] : style === 'all' ? packs : [pack(style)];
 const w = Number(o.width),
   params = preset.params ?? {};
 if (!Number.isInteger(w) || w < 320 || w > 3840 || w % 32) throw Error('Use a multiple of 32 from 320 to 3840');
@@ -33,7 +41,7 @@ const browser = await launch();
 let stream;
 try {
   for (const entry of entries) {
-    const { page, data } = await study(browser, entry, { wind: clip === 'wind' });
+    const { page, data } = await study(browser, entry, { wind: clip === 'wind', shot: Boolean(o.project) });
     for (const [key, value] of Object.entries(params)) {
       const c = data.controls.find((c) => c.id === key);
       if (!c || !Number.isFinite(value) || value < c.min || value > c.max) throw Error('Invalid control ' + key);

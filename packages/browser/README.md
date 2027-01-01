@@ -4,11 +4,11 @@ A browser ES module for drawing with individual REZICS brushes and seeking throu
 
 ## Open a film
 
-Download `rezics-art-direction-0.9.0.tgz` from the [0.9.0 release](https://github.com/rezics/art-direction/releases/tag/v0.9.0). To use plain browser modules, unpack it in a new directory.
+Download `rezics-art-direction-1.0.0.tgz` from the [1.0.0 release](https://github.com/rezics/art-direction/releases/tag/v1.0.0). To use plain browser modules, unpack it in a new directory.
 
 ```sh
 mkdir -p demo/art
-tar -xzf rezics-art-direction-0.9.0.tgz -C demo/art --strip-components=1
+tar -xzf rezics-art-direction-1.0.0.tgz -C demo/art --strip-components=1
 ```
 
 To run the included example immediately, serve `demo` as shown below and open [Three exposures](http://127.0.0.1:8000/art/strip.html). Choose a direction, scrub the centre frame and change the spacing between the three drawings. **Save strip** produces a single PNG with frame numbers. The complete example lives in `strip.html` in the extracted package.
@@ -36,11 +36,11 @@ For a minimal caller, save this page as `demo/index.html`.
 
 Run `python3 -m http.server 8000 --bind 127.0.0.1 --directory demo` and visit [localhost](http://127.0.0.1:8000/). Native module imports need HTTP and a JavaScript MIME type. Keep the package directories together when moving the files. After unpacking, this works without internet access. Use a browser with Canvas 2D, `reset()`, `Path2D`, `DOMMatrix` and `Intl.Segmenter`. Fonts come from the host.
 
-In a project that resolves npm modules, run `npm install ./rezics-art-direction-0.9.0.tgz` and import from `'@rezics/art-direction'` instead of `'./art/index.js'`. TypeScript declarations ship with the tarball. The root import reads only the catalogue and loaders.
+In a project that resolves npm modules, run `npm install ./rezics-art-direction-1.0.0.tgz` and import from `'@rezics/art-direction'` instead of `'./art/index.js'`. TypeScript declarations ship with the tarball. The root import reads only the catalogue and loaders.
 
 ## Draw something new
 
-Replace the module contents with this small sunrise. Only the pixel brush downloads. The palette, marks and geometry are yours. Other media have their own APIs, such as `paper.hinge`, `cel.stroke` and `riso.create`. See [brush signatures](./brushes.d.ts) and the [working methods and examples for each medium](https://github.com/rezics/art-direction/tree/v0.9.0/skills).
+Replace the module contents with this small sunrise. Only the pixel brush downloads. The palette, marks and geometry are yours. Other media have their own APIs, such as `paper.hinge`, `cel.stroke` and `riso.create`. See [brush signatures](./brushes.d.ts) and the [working methods and examples for each medium](https://github.com/rezics/art-direction/tree/v1.0.0/skills).
 
 ```js
 import { loadBrush } from './art/index.js';
@@ -94,8 +94,8 @@ An unknown direction rejects the loader promise with `RangeError`. An invalid fr
 
 ## Build from source
 
-From the [source tree](https://github.com/rezics/art-direction/tree/v0.9.0), run `node packages/browser/build.mjs` with Node 22.2+ and npm. This reads the catalogue, wraps copies of the original brushes and films in isolated ES modules and writes `out/toolkit/rezics-art-direction-0.9.0.tgz` using offline `npm pack`. It never publishes.
+From the [source tree](https://github.com/rezics/art-direction/tree/v1.0.0), run `node packages/browser/build.mjs` with Node 22.2+ and npm. This reads the catalogue, wraps copies of the original brushes and films in isolated ES modules and writes `out/toolkit/rezics-art-direction-1.0.0.tgz` using offline `npm pack`. It never publishes.
 
 For the integration check run `npm ci` at the repository root and `node packages/browser/test.mjs`. Set `CHROME_PATH` for a custom browser executable. Add `--tsc /path/to/typescript/lib/tsc.js` to compile a strict TypeScript caller and check declarations against every installed brush. These tools are used only to test the packed release.
 
-[AGPL-3.0-only](https://github.com/rezics/art-direction/blob/v0.9.0/LICENSE) · [Corresponding source](https://github.com/rezics/art-direction/tree/v0.9.0)
+[AGPL-3.0-only](https://github.com/rezics/art-direction/blob/v1.0.0/LICENSE) · [Corresponding source](https://github.com/rezics/art-direction/tree/v1.0.0)

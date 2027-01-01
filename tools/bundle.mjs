@@ -1,9 +1,19 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, renameSync, writeFileSync, mkdtempSync, rmdirSync, readdirSync } from 'node:fs';
+import {
+  mkdirSync,
+  readFileSync,
+  renameSync,
+  writeFileSync,
+  mkdtempSync,
+  rmdirSync,
+  readdirSync,
+  rmSync,
+} from 'node:fs';
 import { resolve, join, relative } from 'node:path';
 import { folderNames, packs, has, root, version } from './catalog.mjs';
+import { createShot } from './new-shot.mjs';
 
 const out = resolve(root, 'out', 'v' + version);
 mkdirSync(out, { recursive: true });
@@ -58,4 +68,13 @@ all.push(join(root, 'benchmarks/README.md'));
 if (has('0.7.0')) all.push(...files(join(root, 'packages/blender')));
 if (has('0.9.0')) all.push(...files(join(root, 'packages/browser')));
 zip('art-direction-' + version + '-offline', root, all);
+
+// Each starter is a complete, movable project. The directory names double as a printed index.
+const projects = mkdtempSync(join(out, '.projects-'));
+try {
+  for (const p of packs) createShot(p.id, join(projects, p.number + '-' + p.slug));
+  zip('editable-shots', projects, files(projects));
+} finally {
+  rmSync(projects, { recursive: true, force: true });
+}
 writeFileSync(join(out, 'SHA256SUMS'), checks.join('\n') + '\n');

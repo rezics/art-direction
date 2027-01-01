@@ -14,6 +14,17 @@ export async function siteCheck(browser) {
   );
   assert.equal(await page.locator('#plates article').count(), packs.length);
   assert.equal(await page.locator('#edition').textContent(), 'v' + version);
+  assert.ok(
+    (await page.locator('#starters').getAttribute('href')).endsWith('/v' + version + '/editable-shots.zip'),
+  );
+  assert.ok(
+    (await page.locator('#toolkit').getAttribute('href')).endsWith('rezics-art-direction-' + version + '.tgz'),
+  );
+  for (const width of [320, 426, 1366]) {
+    await page.setViewportSize({ width, height: 800 });
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    assert.equal(await page.locator('a[href="#install"]:visible').count(), 1);
+  }
   const poster = page.locator('a.work').first();
   await poster.hover();
   await page.locator('.image canvas').waitFor();

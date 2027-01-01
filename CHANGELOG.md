@@ -1,5 +1,9 @@
 # Releases
 
+## 1.0.0 · Direct, draw and deliver
+
+Start with a brief or pick any of twenty-one media. Each drawing Skill has an offline lab, three performances, synchronized failure cases and a working brush. The separate Art Director helps shortlist treatments and keep shots consistent. Create a self-contained editable project, export its local changes, import the typed browser package or work from four animated Blender scenes. The film collections include frame indices for all sixty-three original actions and twenty-one wind studies.
+
 ## 0.9.0 · Take a single brush into a browser project
 
 The browser package exposes twenty-one typed drawing tools and eighty-four independently seekable films. Import a single medium or render a correction pair on a dedicated canvas without installing script globals. Three exposures, a working example in the package, exports the drawings before, at and after a chosen frame to one PNG. The build works offline and produces a local npm tarball.

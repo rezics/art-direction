@@ -16,7 +16,7 @@ export async function offline(browser, options = {}) {
   return page;
 }
 
-export async function study(browser, entry, { test = false, wind = false } = {}) {
+export async function study(browser, entry, { test = false, wind = false, shot = false } = {}) {
   const page = await offline(browser);
   await page.addScriptTag({ path: entry.js });
   if (test) {
@@ -24,13 +24,27 @@ export async function study(browser, entry, { test = false, wind = false } = {})
     await page.evaluate(() => window.verifyBrush());
   }
   // The transfer is built without access to other shots.
-  await page.addScriptTag({ path: wind ? entry.transfer : entry.studies });
+  await page.addScriptTag({ path: wind || shot ? entry.transfer : entry.studies });
   page.clean();
   const data = await page.evaluate(
-    ({ id, name, number, api, wind }) => {
-      const study = wind
-        ? { id, name, number, controls: [], clips: [{ ...window.RezicsTransfer, id: 'wind' }] }
-        : window.RezicsStudy;
+    ({ id, name, number, api, wind, shot }) => {
+      if (shot) {
+        const scene = window.RezicsTransfer;
+        const valid = (n) => Number.isSafeInteger(n) && n >= 0 && n < scene.frames;
+        if (
+          typeof scene?.title !== 'string' ||
+          !scene.title.trim() ||
+          typeof scene.paint !== 'function' ||
+          !Number.isSafeInteger(scene.frames) ||
+          !valid(scene.hero) ||
+          (scene.events !== undefined && (!Array.isArray(scene.events) || !scene.events.every(valid)))
+        )
+          throw Error('Check the title, paint function, frames, hero and cues in scene.js');
+      }
+      const study =
+        wind || shot
+          ? { id, name, number, controls: [], clips: [{ ...window.RezicsTransfer, id: shot ? 'shot' : 'wind' }] }
+          : window.RezicsStudy;
       if (!window[api]) throw Error('No browser export ' + api);
       const defaults = Object.fromEntries(study.controls.map((c) => [c.id, c.value]));
       const canvas = document.createElement('canvas');
@@ -54,7 +68,7 @@ export async function study(browser, entry, { test = false, wind = false } = {})
       };
       return { ...study, clips: study.clips.map(({ paint: _paint, ...clip }) => clip) };
     },
-    { id: entry.id, name: entry.name, number: entry.number, api: entry.global, wind },
+    { id: entry.id, name: entry.name, number: entry.number, api: entry.global, wind, shot },
   );
   return { page, data };
 }
