@@ -1,6 +1,6 @@
 {
   "name": "@rezics/art-direction",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "private": true,
   "license": "AGPL-3.0-only",
   "type": "module",
@@ -18,6 +18,8 @@
     "prints": "node tools/print-preview.mjs",
     "flight": "node tools/flight.mjs",
     "reel": "node tools/reel.mjs",
+    "toolkit": "node packages/browser/build.mjs",
+    "test:toolkit": "node packages/browser/test.mjs",
     "test:director": "node --test skills/rezics-art-director/scripts/direct.test.mjs"
   },
   "devDependencies": {

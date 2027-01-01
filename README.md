@@ -33,33 +33,45 @@ node tools/install.mjs --dest "$HOME/.agents/skills" rezics-art-director paper c
 
 ![Three cel animation shots](gallery/compare/cel-animation.webp)
 
+## Import a brush
+
+[Download the browser package](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-art-direction-0.9.0.tgz) and install the local file with `npm install ./rezics-art-direction-0.9.0.tgz`. The package contains ES modules, TypeScript declarations, three studies per direction and one transfer film per direction. Start with [Three exposures](packages/browser/README.md), a small working example that puts three poses on one sheet.
+
+```js
+import { loadWind } from '@rezics/art-direction';
+
+const wind = await loadWind('cel');
+const canvas = document.querySelector('canvas'); // Use a dedicated 960 × 540 canvas.
+wind.render(canvas, wind.hero);
+```
+
 ## Editions
 
 <!-- directions -->
 
 | No. | Direction | Try it |
 | --- | --- | --- |
-| 01 | [Pixel art](skills/rezics-pixel-art/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-pixel-art/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-pixel-art.zip) |
-| 02 | [Editorial typography](skills/rezics-editorial/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-editorial/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-editorial.zip) |
-| 03 | [Constellations of type](skills/rezics-constellations/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-constellations/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-constellations.zip) |
-| 04 | [Railway lithograph](skills/rezics-lithograph/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-lithograph/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-lithograph.zip) |
-| 05 | [Swiss grid](skills/rezics-swiss-grid/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-swiss-grid/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-swiss-grid.zip) |
-| 06 | [Technical drawing](skills/rezics-technical-drawing/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-technical-drawing/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-technical-drawing.zip) |
-| 07 | [Cut paper](skills/rezics-cut-paper/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cut-paper/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-cut-paper.zip) |
-| 08 | [Painted wood](skills/rezics-painted-wood/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-painted-wood/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-painted-wood.zip) |
-| 09 | [Embroidered patch](skills/rezics-embroidery/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-embroidery/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-embroidery.zip) |
-| 10 | [Ink landscape](skills/rezics-ink-landscape/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-ink-landscape/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-ink-landscape.zip) |
-| 11 | [Graphite](skills/rezics-graphite/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-graphite/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-graphite.zip) |
-| 12 | [Colour woodblock](skills/rezics-woodblock/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-woodblock/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-woodblock.zip) |
-| 13 | [Risograph](skills/rezics-risograph/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-risograph/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-risograph.zip) |
-| 14 | [Linocut](skills/rezics-linocut/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-linocut/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-linocut.zip) |
-| 15 | [Printed ephemera](skills/rezics-ephemera/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-ephemera/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-ephemera.zip) |
-| 16 | [Cel animation](skills/rezics-cel-animation/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cel-animation/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-cel-animation.zip) |
-| 17 | [Silhouette theatre](skills/rezics-silhouette/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-silhouette/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-silhouette.zip) |
-| 18 | [Axonometric miniature](skills/rezics-axonometric/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-axonometric/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-axonometric.zip) |
-| 19 | [Dry ink animation](skills/rezics-dry-ink/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-dry-ink/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-dry-ink.zip) |
-| 20 | [Gouache backgrounds](skills/rezics-gouache/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-gouache/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-gouache.zip) |
-| 21 | [Motion manga](skills/rezics-motion-manga/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-motion-manga/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.8.0/rezics-motion-manga.zip) |
+| 01 | [Pixel art](skills/rezics-pixel-art/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-pixel-art/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-pixel-art.zip) |
+| 02 | [Editorial typography](skills/rezics-editorial/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-editorial/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-editorial.zip) |
+| 03 | [Constellations of type](skills/rezics-constellations/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-constellations/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-constellations.zip) |
+| 04 | [Railway lithograph](skills/rezics-lithograph/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-lithograph/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-lithograph.zip) |
+| 05 | [Swiss grid](skills/rezics-swiss-grid/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-swiss-grid/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-swiss-grid.zip) |
+| 06 | [Technical drawing](skills/rezics-technical-drawing/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-technical-drawing/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-technical-drawing.zip) |
+| 07 | [Cut paper](skills/rezics-cut-paper/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cut-paper/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-cut-paper.zip) |
+| 08 | [Painted wood](skills/rezics-painted-wood/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-painted-wood/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-painted-wood.zip) |
+| 09 | [Embroidered patch](skills/rezics-embroidery/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-embroidery/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-embroidery.zip) |
+| 10 | [Ink landscape](skills/rezics-ink-landscape/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-ink-landscape/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-ink-landscape.zip) |
+| 11 | [Graphite](skills/rezics-graphite/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-graphite/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-graphite.zip) |
+| 12 | [Colour woodblock](skills/rezics-woodblock/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-woodblock/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-woodblock.zip) |
+| 13 | [Risograph](skills/rezics-risograph/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-risograph/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-risograph.zip) |
+| 14 | [Linocut](skills/rezics-linocut/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-linocut/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-linocut.zip) |
+| 15 | [Printed ephemera](skills/rezics-ephemera/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-ephemera/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-ephemera.zip) |
+| 16 | [Cel animation](skills/rezics-cel-animation/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-cel-animation/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-cel-animation.zip) |
+| 17 | [Silhouette theatre](skills/rezics-silhouette/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-silhouette/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-silhouette.zip) |
+| 18 | [Axonometric miniature](skills/rezics-axonometric/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-axonometric/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-axonometric.zip) |
+| 19 | [Dry ink animation](skills/rezics-dry-ink/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-dry-ink/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-dry-ink.zip) |
+| 20 | [Gouache backgrounds](skills/rezics-gouache/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-gouache/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-gouache.zip) |
+| 21 | [Motion manga](skills/rezics-motion-manga/SKILL.md) | [Open lab](https://rezics.github.io/art-direction/skills/rezics-motion-manga/playground.html) · [ZIP](https://github.com/rezics/art-direction/releases/download/v0.9.0/rezics-motion-manga.zip) |
 
 <!-- /directions -->
 

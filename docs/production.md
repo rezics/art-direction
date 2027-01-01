@@ -88,6 +88,10 @@ Call `look` with `mode="frames"`, `view="camera"`, `shading="solid"` and the fra
 
 These local checks use the same geometry as the headless build. If no add-on is connected, render those frame numbers in Blender with `-f 1,22,45,57` for the finch and the corresponding numbers for each other scene. Keep review images beside the working copy.
 
+## Package the browser API
+
+Run `npm run toolkit` to prepare an installable `.tgz` in `out/toolkit`. Use `npm run test:toolkit` to install a fresh build offline, serve the installed modules on loopback and check them in Chrome. Use `npm run test:toolkit -- --tsc /path/to/typescript/lib/tsc.js` to include a strict TypeScript caller and compare public brush types with runtime exports. The [module guide](../packages/browser/README.md) covers plain HTML and package-based imports. The tarball is distributed through GitHub Releases.
+
 ## Maintain the edition
 
 - `npm run playgrounds` writes the standalone labs from [the template](../playground/lab.html), stylesheet and player. Each installed copy can run independently.

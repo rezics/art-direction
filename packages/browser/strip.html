@@ -1,0 +1,251 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Three exposures / REZICS Art Direction</title>
+    <link rel="icon" href="data:," />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f8f6ee;
+        color: #192629;
+        font:
+          16px/1.45 system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(94%, 1580px);
+        margin: 2vh auto;
+      }
+      header,
+      .row,
+      footer {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      header {
+        border-bottom: 1.5px solid;
+        padding-bottom: 12px;
+      }
+      header b {
+        letter-spacing: -0.04em;
+        font-size: 19px;
+        margin-right: auto;
+      }
+      h1 {
+        font:
+          normal clamp(40px, 5.2vw, 92px)/1.06 Georgia,
+          serif;
+        letter-spacing: -0.04em;
+        margin: 0.34em 0;
+      }
+      button,
+      select,
+      input {
+        font: inherit;
+        cursor: pointer;
+        accent-color: #b8391e;
+        min-height: 42px;
+        color: inherit;
+      }
+      select,
+      button {
+        background: none;
+        border: 1px solid #abafa5;
+        padding: 6px 11px;
+        border-radius: 2px;
+      }
+      button:hover {
+        color: #b8391e;
+        border-color: currentColor;
+      }
+      :focus-visible {
+        outline: 3px solid #21649b;
+        outline-offset: 3px;
+      }
+      output,
+      figcaption {
+        font:
+          14px/1.45 ui-monospace,
+          monospace;
+      }
+      #seek {
+        flex: 1;
+        min-width: 110px;
+      }
+      #views {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      figure {
+        margin: 0;
+      }
+      canvas {
+        width: 100%;
+        display: block;
+        background: #e6e5dd;
+      }
+      figcaption {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+      }
+      figure:nth-child(2) figcaption {
+        color: #b8391e;
+      }
+      footer {
+        border-top: 1px solid #c6c9be;
+        padding: 14px 0;
+        margin-top: 20px;
+        font-size: 14px;
+      }
+      footer button {
+        margin-left: auto;
+      }
+      #status {
+        color: #b8391e;
+      }
+      @media (max-width: 720px) {
+        #views {
+          grid-template-columns: 1fr;
+          gap: 5px;
+        }
+        figcaption {
+          padding: 3px 0;
+        }
+        header b {
+          font-size: 16px;
+        }
+        .row {
+          gap: 8px;
+        }
+        #seek {
+          order: -1;
+          flex-basis: 100%;
+          margin: 0;
+        }
+        footer button {
+          margin-left: 0;
+        }
+        h1 {
+          font-size: 34px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <b>REZICS / Three exposures</b
+        ><select id="style" aria-label="Drawing direction"></select>
+      </header>
+      <h1 id="title">One gust</h1>
+      <p id="status" role="status">Serve the extracted package over HTTP to load the ES modules.</p>
+      <section id="stage" hidden>
+        <div id="views"></div>
+        <div class="row">
+          <button id="back" aria-label="Previous frame">←</button>
+          <output id="frame" for="seek"></output>
+          <button id="next" aria-label="Next frame">→</button>
+          <input id="seek" type="range" min="0" aria-label="Centre frame" />
+          <select id="gap" aria-label="Frame interval">
+            <option value="1">± 1 frame</option>
+            <option value="4" selected>± 4 frames</option>
+            <option value="8">± 8 frames</option>
+            <option value="16">± 16 frames</option>
+          </select>
+        </div>
+        <footer>
+          Check the pose before and after contact. Frame numbers wrap at both ends.<button id="save">
+            Save strip
+          </button>
+        </footer>
+      </section>
+    </main>
+    <script type="module">
+      import { directions, loadWind } from './index.js';
+      const $ = (id) => document.getElementById(id);
+      const frames = ['Before', 'Centre', 'After'].map((label) => {
+        const figure = document.createElement('figure'),
+          image = document.createElement('canvas');
+        const caption = document.createElement('figcaption'),
+          count = document.createElement('span');
+        image.width = 960;
+        image.height = 540;
+        caption.append(label, count);
+        figure.append(image, caption);
+        $('views').append(figure);
+        return { image, count };
+      });
+      let clip,
+        active = 0;
+      function show(n) {
+        const step = Number($('gap').value);
+        const centre = ((n % clip.frames) + clip.frames) % clip.frames;
+        $('seek').value = String(centre);
+        $('frame').textContent = centre + ' / ' + (clip.frames - 1);
+        frames.forEach(({ image, count }, i) => {
+          const f = clip.render(image, centre + (i - 1) * step);
+          count.textContent = 'F' + String(f).padStart(3, '0');
+          image.setAttribute('aria-label', clip.title + ' at frame ' + f);
+        });
+      }
+      async function choose() {
+        const load = ++active;
+        $('stage').hidden = true;
+        $('status').hidden = false;
+        $('status').textContent = 'Drawing…';
+        try {
+          const film = await loadWind($('style').value);
+          if (load !== active) return;
+          clip = film;
+          $('title').textContent = film.title;
+          $('seek').max = String(film.frames - 1);
+          show(film.hero);
+          $('status').hidden = true;
+          $('stage').hidden = false;
+        } catch (error) {
+          if (load === active) $('status').textContent = error.message;
+        }
+      }
+      for (const d of [...directions].sort((a, b) => a.number.localeCompare(b.number))) {
+        $('style').add(new Option(d.number + ' / ' + d.name, d.id));
+      }
+      if (directions.some((d) => d.id === 'dryink')) $('style').value = 'dryink';
+      $('style').onchange = choose;
+      $('seek').oninput = $('gap').onchange = () => show($('seek').valueAsNumber);
+      $('back').onclick = () => show($('seek').valueAsNumber - 1);
+      $('next').onclick = () => show($('seek').valueAsNumber + 1);
+      $('save').onclick = () => {
+        const sheet = document.createElement('canvas');
+        sheet.width = 2912;
+        sheet.height = 612;
+        const pen = sheet.getContext('2d');
+        pen.fillStyle = '#f8f6ee';
+        pen.fillRect(0, 0, sheet.width, sheet.height);
+        pen.fillStyle = '#192629';
+        pen.font = '28px monospace';
+        frames.forEach(({ image, count }, i) => {
+          pen.drawImage(image, 8 + i * 968, 8);
+          pen.fillText(count.textContent, 16 + i * 968, 590);
+        });
+        pen.textAlign = 'right';
+        pen.fillText(clip.title, sheet.width - 16, 590, 818);
+        const link = document.createElement('a');
+        link.download = $('style').value + '-' + $('seek').value + '.png';
+        link.href = sheet.toDataURL();
+        link.click();
+      };
+      choose();
+    </script>
+  </body>
+</html>

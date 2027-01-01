@@ -1,5 +1,9 @@
 # Releases
 
+## 0.9.0 · Take a single brush into a browser project
+
+The browser package exposes twenty-one typed drawing tools and eighty-four independently seekable films. Import a single medium or render a correction pair on a dedicated canvas without installing script globals. Three exposures, a working example in the package, exports the drawings before, at and after a chosen frame to one PNG. The build works offline and produces a local npm tarball.
+
 ## 0.8.0 · Ink, weather and the turn of a page
 
 Three new directions extend cel animation into dry ink, gouache backgrounds and motion manga. Nine actions include a corrected drawing and a deliberate failure at the same instant. Change the force of a stroke, the depth of a painted plane or the panel that carries the impact. One Gust gathers all twenty-one independent takes on the six-second umbrella brief in seven synchronised chapters.

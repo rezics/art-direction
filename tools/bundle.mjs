@@ -56,6 +56,6 @@ for (const file of [
 for (const p of packs) all.push(p.transfer);
 all.push(join(root, 'benchmarks/README.md'));
 if (has('0.7.0')) all.push(...files(join(root, 'packages/blender')));
-if (has('1.0.0')) all.push(...files(join(root, 'packages/browser')));
+if (has('0.9.0')) all.push(...files(join(root, 'packages/browser')));
 zip('art-direction-' + version + '-offline', root, all);
 writeFileSync(join(out, 'SHA256SUMS'), checks.join('\n') + '\n');
