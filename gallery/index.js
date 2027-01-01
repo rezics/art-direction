@@ -32,6 +32,13 @@
     const intro = document.createElement('p');
     intro.textContent = p.blurb;
     plate.append(a, intro);
+    if (['wood', 'embroidery', 'axonometric'].includes(p.id)) {
+      const model = document.createElement('a');
+      model.className = 'model-link';
+      model.href = 'gallery/models.html#' + p.id;
+      model.textContent = 'See the Blender model →';
+      plate.append(model);
+    }
     byId('plates').append(plate);
   }
 })();

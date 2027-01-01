@@ -245,3 +245,14 @@ footer span {
     font-size: 11px;
   }
 }
+.model-link {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+@media (max-width: 520px) {
+  header nav a[href^='https://github.com'] {
+    display: none;
+  }
+}

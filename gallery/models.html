@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Material studies / REZICS</title>
+    <link rel="stylesheet" href="gallery.css" />
+    <link rel="stylesheet" href="models.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="word" href="../index.html">REZICS</a>
+        <a class="crumb" href="../index.html">Art Direction</a>
+        <nav aria-label="Collection">
+          <a href="../index.html">Gallery</a><a href="director.html">Choose</a><a href="compare.html">Compare</a>
+        </nav>
+      </header>
+      <div class="mast">
+        <h1>Material studies</h1>
+        <p>Blender / Cycles &nbsp; · &nbsp; 24 fps</p>
+      </div>
+      <div class="bench">
+        <section aria-label="Rendered animation" class="viewer">
+          <div class="frame">
+            <video playsinline muted preload="auto" id="movie" aria-label="Rendered animation"></video>
+            <button id="screen" aria-label="Play" type="button">
+              <svg viewBox="0 0 64 64" aria-hidden="true">
+                <circle cx="32" cy="32" r="31" />
+                <path d="M26 20 L45 32 L26 44Z" />
+              </svg>
+            </button>
+          </div>
+          <div class="transport">
+            <button id="play" type="button">Play</button>
+            <button id="back" aria-label="Previous frame" type="button">−</button>
+            <button id="next" aria-label="Next frame" type="button">+</button>
+            <input type="range" id="frame" aria-label="Frame" min="1" max="120" value="1" />
+            <output for="frame" id="counter">001 / 120</output>
+            <button id="expand" type="button" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+          </div>
+          <div id="cues" aria-label="Jump to a pose"></div>
+          <p role="alert" id="failure" hidden>
+            Could not load the H.264 preview. Try opening the full movie in a media player.
+          </p>
+        </section>
+        <aside aria-label="Choose a model">
+          <div id="models"></div>
+          <div class="caption">
+            <div class="eyebrow" id="name"></div>
+            <h2 id="title"></h2>
+            <p id="idea"></p>
+            <p id="build"></p>
+            <a class="obtain" id="project" href="https://github.com/rezics/art-direction/releases"
+              >Get the Blender project ↓</a
+            >
+            <div class="sources">
+              <a id="movieFile">1080p movie ↗</a><a id="python">Build script</a><a id="lab">2D studies</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <footer>
+        <span>REZICS Art Direction</span><a href="../index.html">All directions</a
+        ><a href="../LICENSE">AGPL-3.0-only</a>
+      </footer>
+    </main>
+    <script src="catalogue.js"></script>
+    <script src="model-shots.js"></script>
+    <script src="models.js"></script>
+  </body>
+</html>

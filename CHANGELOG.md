@@ -1,5 +1,9 @@
 # Releases
 
+## 0.6.0 · Model the hidden side
+
+A wind-up finch, an embroidered moth and an assembling coastal station each have a 120-frame Blender timeline, a reproducible scene builder, a playable Cycles preview and a 1080p master. Nine separate Canvas studies demonstrate the same materials in two dimensions. Project archives preserve the geometry and keyframes. The embroidery brush now exposes a copy of its stitch paths for projection onto a moving surface.
+
 ## 0.5.0 · Tell a story with a fold or an opening
 
 Two new directions explore printed ephemera and silhouette theatre. Reposition a postmark or crease, rig a joint at its real pivot and change the distance to the screen. Six new short studies show how small shifts in layering, tension and negative space alter the action.

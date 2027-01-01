@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS • Axonometric miniature"
+  short_description: "Build and animate small worlds in parallel projection"
+  default_prompt: "Use $rezics-axonometric to design a moving miniature with an orthographic camera, a readable cutaway base and a working mechanism."

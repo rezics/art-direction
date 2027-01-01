@@ -41,6 +41,34 @@ export async function siteCheck(browser) {
   );
   await page.locator('#next').click();
   assert.equal(await page.locator('#seek').inputValue(), '61');
+  await page.goto(entry);
+  await page.getByRole('link', { name: 'Models', exact: true }).click();
+  for (const name of ['Painted wood', 'Embroidered patch', 'Axonometric miniature']) {
+    const card = page.getByRole('button', { name, exact: true });
+    await card.click();
+    await page.locator('#models [aria-pressed="true"][aria-label="' + name + '"]').waitFor();
+    await page.waitForFunction(() => {
+      const v = document.querySelector('video');
+      return !v.error && v.readyState >= 2 && v.videoWidth === 1280 && v.duration === 5;
+    });
+    const cue = page.locator('#cues button').nth(2);
+    const frame = Number(await cue.getAttribute('value'));
+    await cue.click();
+    await page.waitForFunction((n) => {
+      const v = document.querySelector('video');
+      return !v.seeking && Math.floor(v.currentTime * 24) + 1 === n;
+    }, frame);
+    await page.click('#back');
+    assert.equal(await page.locator('#frame').inputValue(), String(frame - 1));
+    await page.click('#play');
+    await page.waitForFunction((n) => Number(document.querySelector('#frame').value) > n + 2, frame);
+    await page.click('#play');
+    assert.match(await page.locator('#project').getAttribute('href'), /-scene\.zip$/);
+    for (const width of [320, 1366]) {
+      await page.setViewportSize({ width, height: 800 });
+      assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth));
+    }
+  }
   page.clean();
   await page.close();
 }

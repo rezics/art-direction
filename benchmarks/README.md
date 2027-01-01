@@ -27,6 +27,9 @@ Each transfer uses a copy of a different author's Skill, its brush and its techn
 | [Linocut](wind/linocut.js) | Two relief plates, hatching, carved gaps and rolling ink | The Last Ferry needs its own black face and hand shapes to read over the moving vermilion block. |
 | [Printed ephemera](wind/ephemera.js) | Deckled cards, type, folds, ticket stock, tape and a cancellation mark | A new character and canopy act on a moving postcard. Two-frame holds keep the paper still between changes. |
 | [Silhouette theatre](wind/silhouette.js) | Shadow projection, hinges, reach and gauze | Two arms move a sliding runner on the west embankment. Flexible panels are timed by hand and snap at the turn. |
+| [Painted wood](wind/wood.js) | Shaped panels, wood grain, brass fittings and simulated lighting | The new sailor duck uses a jointed sleeve and a hand-linked shaft. Side-view boards reverse independently. |
+| [Embroidered patch](wind/embroidery.js) | Felt, fill, satin, crossbars and running stitches | The moving canopy needed projected stitch endpoints. The public paths() method now exposes independent copies for the next drawing. |
+| [Axonometric miniature](wind/axonometric.js) | Axonometric projection, solids, faces and contact shadows | The pier, sailor, gripping arms, spray and curved ribs use new geometry. The 2D artist still controls the order of surfaces. |
 
 ## Reproduce a result
 

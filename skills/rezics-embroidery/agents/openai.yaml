@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Embroidered Patch"
+  short_description: "Lay directional stitches and animate a cloth patch"
+  default_prompt: "Use $rezics-embroidery to design and animate an original stitched patch."

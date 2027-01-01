@@ -1,6 +1,6 @@
 // Generated from the study sources by tools/gallery.mjs
 globalThis.ArtLibrary = {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "index": [
     {
       "id": "pixel",
@@ -337,6 +337,102 @@ globalThis.ArtLibrary = {
             145
           ],
           "note": "The woodland opens in three stages. A fox wakes just in time for a firefly to land on its nose."
+        }
+      ]
+    },
+    {
+      "id": "wood",
+      "folder": "rezics-painted-wood",
+      "number": "08",
+      "name": "Painted wood",
+      "blurb": "A cut edge reveals the timber beneath a moving coat of colour.",
+      "clips": [
+        {
+          "id": "orchard",
+          "title": "One bite of autumn",
+          "frames": 120,
+          "hero": 36,
+          "events": [
+            15,
+            29,
+            45,
+            57,
+            76,
+            91
+          ],
+          "note": "An illustrated side view of the wind-up finch. Follow the grain through each hop and watch for the raw rim under the wing."
+        },
+        {
+          "id": "rocker",
+          "title": "Half a lullaby",
+          "frames": 120,
+          "hero": 15,
+          "events": [
+            16,
+            46,
+            74,
+            104
+          ],
+          "note": "The hare rocks on a circular runner. Track the moving point where the painted edge meets its shadow."
+        },
+        {
+          "id": "tide",
+          "title": "High water at noon",
+          "frames": 96,
+          "hero": 45,
+          "events": [
+            11,
+            34,
+            61,
+            85
+          ],
+          "note": "An eccentric brass pin drives the fountain above a little blue whale. Scrub slowly to see the rod lean across the wheel."
+        }
+      ]
+    },
+    {
+      "id": "embroidery",
+      "folder": "rezics-embroidery",
+      "number": "09",
+      "name": "Embroidered patch",
+      "blurb": "Turn the thread across each wing to catch a different glint of light.",
+      "clips": [
+        {
+          "id": "moon-moth",
+          "title": "Moon moth",
+          "frames": 168,
+          "hero": 117,
+          "events": [
+            24,
+            59,
+            110,
+            125
+          ],
+          "note": "Bind the felt first. Watch the glints change as staggered rows fill the wing cells and the last star ties off."
+        },
+        {
+          "id": "leap",
+          "title": "Against the tide",
+          "frames": 120,
+          "hero": 53,
+          "events": [
+            16,
+            60,
+            98
+          ],
+          "note": "Carry the fish across three moving layers of cloth. Track the pale thread where the tail clears the foam."
+        },
+        {
+          "id": "poppies",
+          "title": "Opening hour",
+          "frames": 144,
+          "hero": 70,
+          "events": [
+            23,
+            72,
+            109
+          ],
+          "note": "Open alternate petals first and let the center expand as the petals spread. Follow the gold stamens through the turn."
         }
       ]
     },
@@ -735,6 +831,54 @@ globalThis.ArtLibrary = {
           "note": "One swallow tips the balance pole and another helps to steady it. Watch the free leg answer the tilt while the shoe on the wire stays planted."
         }
       ]
+    },
+    {
+      "id": "axonometric",
+      "folder": "rezics-axonometric",
+      "number": "18",
+      "name": "Axonometric miniature",
+      "blurb": "A parallel camera turns a working landscape into a tabletop model.",
+      "clips": [
+        {
+          "id": "coast-local",
+          "title": "Coast local",
+          "frames": 144,
+          "hero": 62,
+          "events": [
+            0,
+            36,
+            72,
+            108
+          ],
+          "note": "A fast 2D projection of the coastal station. Follow the wheels as the train rolls between the two stops."
+        },
+        {
+          "id": "lift-bridge",
+          "title": "The lift bridge",
+          "frames": 168,
+          "hero": 53,
+          "events": [
+            26,
+            42,
+            84,
+            126
+          ],
+          "note": "Watch the lifting leaves in this 2D diagram. Their railings rise with the deck while the yellow pivot pins stay on the quay."
+        },
+        {
+          "id": "harvest",
+          "title": "Wind in the barley",
+          "frames": 144,
+          "hero": 15,
+          "events": [
+            0,
+            36,
+            72,
+            108
+          ],
+          "note": "Follow a red band through one turn of this 2D mill. The canvas sails stay in a vertical plane above the waving crop."
+        }
+      ]
     }
   ],
   "profiles": [
@@ -1066,6 +1210,71 @@ globalThis.ArtLibrary = {
       "cost": "low",
       "trial": "Separate the gesture from the body using a single opening to the lit background.",
       "watch": "Check overlapping limbs at the fastest beat. Interior detail cannot rescue a closed gap."
+    },
+    {
+      "id": "wood",
+      "slug": "painted-wood",
+      "content": [
+        "object",
+        "character"
+      ],
+      "mood": [
+        "warm",
+        "tactile",
+        "playful"
+      ],
+      "motion": [
+        "still",
+        "loop"
+      ],
+      "copy": "short",
+      "cost": "high",
+      "trial": "Pivot one painted joint while the grain follows the solid piece.",
+      "watch": "Account for hidden faces and keep the pivot on the same drilled point."
+    },
+    {
+      "id": "embroidery",
+      "slug": "embroidery",
+      "content": [
+        "object",
+        "type"
+      ],
+      "mood": [
+        "tender",
+        "tactile",
+        "warm"
+      ],
+      "motion": [
+        "still",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "high",
+      "trial": "Turn the contour into a stitched border and change thread direction at the focal form.",
+      "watch": "Check the smallest counter against stitch width. Dense fills raise the stitch count."
+    },
+    {
+      "id": "axonometric",
+      "slug": "axonometric",
+      "content": [
+        "diagram",
+        "object",
+        "landscape"
+      ],
+      "mood": [
+        "curious",
+        "precise",
+        "playful"
+      ],
+      "motion": [
+        "still",
+        "loop",
+        "reveal"
+      ],
+      "copy": "short",
+      "cost": "high",
+      "trial": "Expose the main action on the nearest plane and keep the projected axes fixed.",
+      "watch": "Check occlusion at the back corner. Additional visible faces multiply drawing work."
     }
   ]
 };

@@ -1,0 +1,4 @@
+interface:
+  display_name: "REZICS Painted Wood"
+  short_description: "Carve, paint and animate wooden miniatures"
+  default_prompt: "Use $rezics-painted-wood to design and animate a carved wooden miniature with a working joint."

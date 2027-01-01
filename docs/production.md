@@ -28,6 +28,39 @@ npm run proof -- cut-paper
 
 Use **Copy settings** in a lab and save the resulting JSON in a file. `npm run study -- --settings my-shot.json` replays the selected corrected frame as a PNG. Remove the frame field from the JSON to render a movie. Choose a clip identifier from [the catalogue](../gallery/catalogue.js). A clip accepts integers from zero to one less than its frame count. Typography uses the browser's local fonts. Expect metrics, antialiasing and small marks to vary across platforms.
 
+## Rebuild a model
+
+[Material studies](../gallery/models.html) plays actual Cycles renders. The web labs linked under **2D studies** use separate illustrations. The [model release](https://github.com/rezics/art-direction/releases/tag/v0.6.0) includes editable project archives and H.264 masters. Model frame numbers run from 1 to 120. Use the frame strip, arrow keys or cue names to inspect an event. **Play** starts at frame 1 when the poster is visible.
+
+Open each builder in a fresh headless process. It resets the current scene. The slug is `painted-wood`, `embroidery` or `axonometric`. Install Blender 5.3 with Cycles. At the repository root, choose an empty output directory and run the following commands for one model.
+
+```sh
+slug=painted-wood
+dest="$PWD/.temp/models/$slug"
+blender --factory-startup -b -t 6 --python-exit-code 1 \
+  -P "skills/rezics-$slug/scripts/build.py" -- --out "$dest"
+blender --factory-startup -b "$dest/$slug.blend" -t 6 --python-exit-code 1 \
+  --python-expr 'import bpy; r=bpy.context.scene.render; r.resolution_x=1920; r.resolution_y=1080; r.resolution_percentage=100; r.image_settings.color_mode="RGB"; r.image_settings.color_depth="8"' \
+  -o "$dest/shot-####" -F PNG -s 1 -e 120 -a
+npm run models -- --input .temp/models --scene "$slug" --output .temp/previews
+```
+
+Add `--draft` after the build script's output path for a lighting test. Omit `--output` on the last line to replace the corresponding gallery preview after reviewing the complete sequence. The movie uses a smaller raster for browser playback. Preserve the original frame files when making another delivery.
+
+## Inspect poses through MCP for Blender
+
+Use a disposable copy of the generated scene. In a separate Blender window with the add-on connected, check `get_addon_status`, then `get_scene_info`. Confirm the scene, camera and timeline. The builders reset a scene and belong in a fresh process. Keep the interactive review separate from the rebuild.
+
+Call `look` with `mode="frames"`, `view="camera"`, `shading="solid"` and the frame numbers below. Repeat with `shading="rendered"` to check material response. Use `mode="camera"` for a single pose. A frame strip can crop the sides. Judge final framing and grain from the full-size local renders.
+
+| Scene | Frames | What to check |
+| --- | --- | --- |
+| Wind-up finch | 1, 22, 45, 57 | Air under both feet, beak near the berry, moving key |
+| Moon moth | 1, 43, 83, 108 | Perimeter, fill angle, eyespots and thread highlights |
+| Coastal station | 1, 51, 82, 112 | Fixed coastline, clock clearance, train and platform |
+
+These local checks use the same geometry as the headless build. If no add-on is connected, render those frame numbers in Blender with `-f 1,22,45,57` for the finch and the corresponding numbers for each other scene. Keep review images beside the working copy.
+
 ## Maintain the edition
 
 - `npm run playgrounds` writes the standalone labs from [the template](../playground/lab.html), stylesheet and player. Each installed copy can run independently.

@@ -9,7 +9,7 @@ const out = resolve(root, 'out', 'v' + version);
 mkdirSync(out, { recursive: true });
 const checks = [];
 const exclude = new Set(['__pycache__', 'node_modules', '.git', '.temp', '.DS_Store']);
-const extensions = /\.(md|txt|html|svg|js|mjs|css|json|png|webp|ya?ml|py|ts|woff2|webm)$/i;
+const extensions = /\.(md|txt|html|svg|js|mjs|css|json|png|webp|ya?ml|py|ts|woff2|webm|mp4)$/i;
 function files(base) {
   return readdirSync(base, { withFileTypes: true }).flatMap((d) => {
     if (exclude.has(d.name)) return [];
